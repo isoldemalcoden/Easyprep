@@ -6,9 +6,9 @@ export const currentSeason = (d = new Date()): Season => SEASONS[Math.floor(((d.
 
 const SEASON_HINTS: [Season, RegExp][] = [
   ['Frühling', /spargel|bärlauch|rhabarber/i],
-  ['Sommer', /erdbeer|wassermelone|pfirsich|grill/i],
-  ['Herbst', /kürbis|maronen|zwetschge|pflaume|rotkohl/i],
-  ['Winter', /spekulatius|lebkuchen|maronen|grünkohl|rotkohl|glühwein|advent|weihnacht/i],
+  ['Sommer', /erdbeer|wassermelone|pfirsich|aprikose|grill/i],
+  ['Herbst', /kürbis(?!kern)|maronen|zwetschge|pflaume|rotkohl|wirsing|austernpilz/i],
+  ['Winter', /spekulatius|lebkuchen|maronen|grünkohl|rotkohl|glühwein|advent|weihnacht|wirsing|schmorbraten|rouladen|camembert/i],
 ];
 
 /** Gepflegte Angabe, sonst Vorschlag aus Titel und Zutaten (für Importe). */
@@ -45,7 +45,8 @@ export function tags(r: Recipe): Tag[] {
   if (nutrition(r).protein >= 30 || r.labels?.includes('High Protein')) out.push('High Protein');
   if (complete && items.every((i) => i!.kind === 'plant')) out.push('Vegan');
   if (complete && items.every((i) => i!.kind === 'plant' || i!.kind === 'animal')) out.push('Vegetarisch');
-  return out;
+  // Angaben der Quelle ergänzen die berechneten Tags
+  return ALL_TAGS.filter((t) => out.includes(t) || r.labels?.includes(t));
 }
 
 export function formatAmount(amount: number | null, unit: Unit): string {

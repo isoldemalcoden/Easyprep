@@ -51,7 +51,7 @@ export const PASTELS = ['#BBE8FD', '#BBF2CD', '#FEDFBC', '#FFD0DC', '#E0D0FB'];
 
 const CATEGORIES: Category[] = [
   ['pasta', 'Pasta'], ['ofen', 'Aus dem Ofen'], ['pfanne', 'Pfanne & Topf'], ['klassiker', 'Klassiker'],
-  ['suppen', 'Suppen'], ['salate', 'Salate & Bowls'], ['fruehstueck', 'Frühstück'],
+  ['suppen', 'Suppen'], ['salate', 'Salate & Bowls'], ['fruehstueck', 'Frühstück'], ['suesses', 'Süßes & Snacks'],
 ].map(([id, name], order) => ({ id, name, order, hidden: false, color: PASTELS[order % PASTELS.length] }));
 
 export const initialState = (): AppState => ({
@@ -79,6 +79,8 @@ export async function loadState(store: RecordStore): Promise<AppState> {
   const { id: _, ...rest } = meta;
   Object.assign(state, rest);
   state.settings = { ...initialState().settings, ...state.settings };
+  // Neue Standard-Kategorien aus App-Updates ergänzen
+  state.categories = [...state.categories, ...CATEGORIES.filter((c) => !state.categories.some((x) => x.id === c.id))];
   // Neue Start-Rezepte aus App-Updates ergänzen, gelöschte bleiben gelöscht
   const have = new Set(state.recipes.map((r) => r.id));
   state.recipes = [...state.recipes, ...SEED_RECIPES.filter((r) => !have.has(r.id) && !state.deletedSeeds.includes(r.id))];

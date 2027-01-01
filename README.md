@@ -75,7 +75,7 @@ Der Paletten-Button oben rechts wechselt zwischen Pastell, Weihnachten und Herbs
 ## Vor dem Benutzen prüfen
 
 - Zutaten, Zeiten, Portionen, Nährwerte und Haltbarkeit stammen aus der Rezeptliste. Bei Spannen gilt der kleinere Wert.
-- Mengen mit `*` standen nicht im Original und wurden ergänzt. Pilz-Stroganoff fehlte in der Liste und ist neu geschrieben.
+- Mengen mit `*` standen nicht im Original und wurden ergänzt.
 - Die Arbeitsschritte sind für den Ablaufplan ausformuliert. Schritte und Thermomix-Angaben sind nicht probegekocht.
 - Nährwerte importierter Rezepte sind grobe Schätzungen. Ernährungs-Filter ersetzen keinen Blick auf die Verpackung.
 

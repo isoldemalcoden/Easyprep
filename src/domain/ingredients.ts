@@ -198,6 +198,22 @@ Sriracha|p|100,2,20,1|100|
 `,
   Sonstiges: `
 Wasser|p|0,0,0,0|100|
+Pangasius|f|90,15,0,3|125|
+Seelachs|f|80,18,0,1|125|seelachsfilet
+Schlemmerfilet|f|170,13,8,10|380|schlemmerfilet spargel
+Halloumi|a|320,22,2,25|225|
+Spargel|p|20,2,2,0|500|weißer oder grüner spargel
+Wirsing|p|27,3,2,0|800|
+Schupfnudeln|a|170,4,34,1|400|
+Spätzle|a|200,7,35,3|400|eierspätzle;frische eierspätzle
+Fettuccine|p|355,12,72,2|500|linguini;frische linguini;frische paccheri;udon-nudeln;chilinudeln
+Sojasoße|p|60,8,6,0|100|
+Austernpilze|p|33,3,4,0|30|buchenpilze;champignon-buchenpilze
+Kohlrabi|p|27,2,4,0|350|
+Radieschen|p|16,1,3,0|10|
+Gelatine|m|340,85,0,0|2|
+Chorizo|m|450,24,2,38|100|
+Sojasahne|p|180,3,2,17|250|
 Zitronensaft|p|22,0,7,0|40|
 Tahini|p|595,17,21,54|100|tahin
 Ajvar|p|90,2,10,5|300|

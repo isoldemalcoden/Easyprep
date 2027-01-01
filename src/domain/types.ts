@@ -47,7 +47,7 @@ export interface Recipe {
   /** Nährwerte pro Portion laut Quelle; sonst werden sie aus den Zutaten geschätzt */
   given?: { kcal: number; protein: number; carbs: number; fat: number };
   seasons?: Season[];
-  labels?: ('10 Min.' | 'High Protein')[];
+  labels?: ('Fisch' | '10 Min.' | 'High Protein' | 'Vegan' | 'Vegetarisch')[];
 }
 
 export type Season = 'Frühling' | 'Sommer' | 'Herbst' | 'Winter';

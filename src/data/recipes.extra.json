@@ -1,0 +1,2903 @@
+[
+{
+"id": "lachsnudeln",
+"title": "Lachsnudeln",
+"categoryId": "ofen",
+"servings": 4,
+"minutes": 30,
+"ingredients": [
+"500 g Nudeln",
+"200 g Räucherlachs",
+"200 g Cocktailtomaten",
+"1 Zwiebel",
+"1 Bund Lauchzwiebeln",
+"1 Zitrone",
+"400 ml Sahne",
+"400 ml Milch",
+"3 EL Gemüsebrühe",
+"2 TL Salz",
+"frisch gemahlener Pfeffer",
+"Zitronenabrieb",
+"Kräuter"
+],
+"steps": [
+"Nudeln in eine Auflaufform geben.",
+"Räucherlachs, Tomaten, Zwiebeln und Lauchzwiebeln darauf verteilen.",
+"Soßenzutaten in einem Messbecher aufmixen, über die Nudeln gießen und mit Zitronenscheiben belegen.",
+"Bei 220 °C 30 Min. backen, danach umrühren und mit frischen Kräutern garnieren."
+],
+"tm": "Soßenzutaten 10 Sek./Stufe 5 verrühren; im Ofen backen (oder als klassische Auflaufform).",
+"nutrition": [
+640,
+26,
+64,
+30
+],
+"labels": [
+"Fisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gut aufwärmbar.",
+"by": "hofladen_roell",
+"ref": "hofladen_roell"
+},
+{
+"id": "schnelle-fetapasta-feierabendblech",
+"title": "Schnelle Fetapasta – Feierabendblech",
+"categoryId": "ofen",
+"servings": 4,
+"minutes": 30,
+"ingredients": [
+"500 g Nudeln",
+"1 Feta",
+"300 g Tomaten",
+"1 Zwiebel",
+"1 Bund Frühlingszwiebeln",
+"850 ml Wasser",
+"2 EL Öl",
+"2 EL Tomatenmark",
+"250 ml Sahne",
+"2 EL Gemüsebrühe",
+"1 TL Salz",
+"Pfeffer",
+"Kräuter"
+],
+"steps": [
+"Ungekochte Nudeln in die Form legen, Feta darauf geben, Tomaten und Frühlingszwiebeln verteilen.",
+"Flüssigkeitszutaten im Messbecher mixen, über das Blech gießen und bei 200 °C 30 Min. backen.",
+"Zum Schluss Feta mit den Nudeln vermengen und mit Kräutern servieren."
+],
+"tm": "Flüssigkeit 10 Sek./Stufe 5 mixen; restliche Schritte im Ofen.",
+"nutrition": [
+610,
+20,
+66,
+28
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "hofladen_roell",
+"ref": "hofladen_roell"
+},
+{
+"id": "schnelle-spargelnudeln-mit-parmesan-aus-dem-ofen",
+"title": "Schnelle Spargelnudeln mit Parmesan aus dem Ofen",
+"categoryId": "ofen",
+"servings": 3,
+"minutes": 40,
+"ingredients": [
+"250 g Nudeln",
+"1/2 Bund Frühlingszwiebeln",
+"1 kg weißer oder grüner Spargel",
+"150 g geriebener Parmesan",
+"500 g Gemüsebrühe",
+"200 g Sahne",
+"200 g Frischkäse",
+"Salz",
+"Pfeffer",
+"Muskat"
+],
+"steps": [
+"Nudeln und Frühlingszwiebeln in die Form geben, Spargel darüber verteilen.",
+"Soße im Mixbecher aufmixen und über den Spargel geben.",
+"Mit Deckel bei 200 °C 40 Min. backen, nach der Hälfte der Zeit Parmesan zugeben und einmal umrühren."
+],
+"tm": "Soße 15 Sek./Stufe 5 verrühren; Backen in ofenfester Form mit Deckel.",
+"nutrition": [
+670,
+29,
+57,
+34
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "hofladen_roell",
+"ref": "hofladen_roell"
+},
+{
+"id": "rouladen-jaeger-style",
+"title": "Rouladen Jäger-Style",
+"categoryId": "klassiker",
+"servings": 4,
+"minutes": 140,
+"ingredients": [
+"4 Rouladen",
+"300 g Champignons",
+"1 Zwiebel",
+"150 g Lauch",
+"4–8 Scheiben Speck",
+"4–8 TL Senf",
+"Thymian",
+"Salz",
+"Pfeffer",
+"200 ml Weißwein",
+"200 ml heiße Brühe",
+"2 Thymianzweige",
+"Bratfond",
+"150 ml Schlagsahne",
+"2 EL Mehl",
+"Zucker"
+],
+"steps": [
+"Rouladen klopfen, würzen, mit Senf bestreichen und mit Speck, ca. 40 g Champignons pro Roulade und Zwiebeln füllen, aufrollen und mit Küchengarn fixieren.",
+"Mit Lauch und restlichen Zwiebeln in die Form (UltraPro 3,5 l oder Bräter) legen, Wein/Saft, Brühe und Thymian angießen.",
+"Mit Deckel bei 190 °C Ober-/Unterhitze 2 Std. schmoren; nach 1 Std. übrige Champignons zugeben.",
+"Rouladen und Thymian herausnehmen; Sahne mit Mehl und Bratfond verrühren, andicken und abschmecken."
+],
+"tm": "Soßenbindung alternativ 3–4 Min./95 °C/Stufe 3 im Topf; Schmoren im Ofen.",
+"nutrition": [
+620,
+48,
+14,
+38
+],
+"labels": [
+"High Protein"
+],
+"days": 3,
+"freeze": true,
+"tip": "Laut Notiz („Notfallessen auf Eis“) portionsweise mit Soße einfrierbar.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "klassischer-rinderschmorbraten",
+"title": "Klassischer Rinderschmorbraten",
+"categoryId": "klassiker",
+"servings": 8,
+"minutes": 180,
+"ingredients": [
+"1,6 kg ausgelöste Rinderschulter",
+"Salz",
+"Pfeffer",
+"Mehl",
+"3 EL Rapsöl",
+"500 g Sellerieknolle",
+"3 Möhren",
+"3 rote Zwiebeln",
+"weißer Teil von 2 Stangen Lauch",
+"3–4 EL Tomatenmark",
+"250 ml Rotwein",
+"600 ml Rinderbrühe",
+"300 ml Portwein",
+"1 Knoblauchzehe",
+"3 Lorbeerblätter",
+"2 TL Pfefferkörner",
+"1 TL Wacholderbeeren"
+],
+"steps": [
+"Fleisch würzen, mehlieren und in Öl rundum kräftig anbraten; herausnehmen.",
+"Gemüse würfeln, im Bratensatz anrösten, Tomatenmark zugeben, mit Rotwein/Traubensaft ablöschen, Brühe aufkochen.",
+"Portwein/Essig, Knoblauch, Lorbeer, Pfeffer und Wacholder zugeben, ca. 10 Min. köcheln.",
+"Sud und Gemüse in die Form (UltraPro 5,7 l oder Bräter) füllen, Fleisch einlegen und zugedeckt bei 160 °C Ober-/Unterhitze 2,5–3 Std. auf unterster Schiene schmoren.",
+"Fleisch herausnehmen, Soße durchpassieren und einkochen; Fleisch in Scheiben schneiden."
+],
+"tm": "Gemüse optional vorab zerkleinern; Schmoren im Ofen/Bräter.",
+"nutrition": [
+540,
+47,
+15,
+28
+],
+"labels": [
+"High Protein"
+],
+"days": 3,
+"freeze": false,
+"tip": "Ideal für Sonntags-Meal-Prep.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "mediterranes-feta-zwiebel-schnitzel",
+"title": "Mediterranes Feta-Zwiebel-Schnitzel",
+"categoryId": "ofen",
+"servings": 4,
+"minutes": 60,
+"ingredients": [
+"4 Puten- oder Schweineschnitzel",
+"1 große Gemüsezwiebel",
+"2 rote Paprika",
+"200 g Schlagsahne",
+"150 ml Milch",
+"1 EL Mehl",
+"2 TL getrockneter Thymian",
+"2 TL getrockneter Oregano",
+"1 TL Rosmarin",
+"1 Knoblauchzehe",
+"1/2 TL Zucker",
+"2 TL Gewürz-Paste",
+"Salz",
+"Pfeffer",
+"200 g Feta"
+],
+"steps": [
+"Zwiebel in Streifen, Paprika in Ringe schneiden.",
+"Schnitzel halbieren und mit Zwiebeln und Paprika in die Form (UltraPro 3,3 l oder Auflaufform) geben.",
+"Sahne, Milch, Mehl und Gewürze verrühren, Feta zerkrümeln/reiben.",
+"Zuerst Soße, dann Käse über die Schnitzel geben und bei 200 °C Ober-/Unterhitze 20 Min. mit Deckel sowie weitere 15–20 Min. ohne Deckel garen."
+],
+"tm": "Soße 10 Sek./Stufe 4 verrühren; Backen im Ofen.",
+"nutrition": [
+580,
+48,
+17,
+34
+],
+"labels": [
+"High Protein"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "kartoffelgratin-topping-fuer-gulasch-auflauf",
+"title": "Kartoffelgratin-Topping (für Gulasch / Auflauf)",
+"categoryId": "ofen",
+"servings": 4,
+"minutes": 80,
+"ingredients": [
+"1 kg Kartoffeln",
+"200 ml Schlagsahne",
+"100 ml Milch",
+"3 TL Salz",
+"1/2 TL Muskatnuss",
+"1 Prise Pfeffer"
+],
+"steps": [
+"Sahne, Milch und Gewürze mischen.",
+"Kartoffeln in den Deckel der UltraPro-Auflaufform (3,3 l) schichten und mit dem Gemisch übergießen. 1 Std. vor Garzeitende auf das Gulasch setzen und gemeinsam weitergaren; danach 5 Min. ruhen lassen."
+],
+"tm": "Guss 10 Sek./Stufe 3 verrühren; Gratin im Ofen überbacken.",
+"nutrition": [
+360,
+9,
+44,
+16
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "kaiserschmarren-aus-dem-backofen",
+"title": "Kaiserschmarren aus dem Backofen",
+"categoryId": "suesses",
+"servings": 6,
+"minutes": 35,
+"ingredients": [
+"5 Eier",
+"250 ml Milch",
+"50 g Puderzucker",
+"180 g Mehl",
+"60 g Zucker",
+"100 g Butter",
+"Puderzucker zum Bestäuben; dazu Pflaumenmus oder Aprikosenmarmelade"
+],
+"steps": [
+"Eigelb mit Milch und Puderzucker schaumig rühren, Mehl unterheben.",
+"Eiweiß mit Zucker zu Eischnee schlagen und unterheben.",
+"Butter in der Form (UltraPro 3,3 l) bei 180 °C Umluft schmelzen, Teig eingießen und ohne Deckel 15–20 Min. goldbraun backen.",
+"Zerteilen, mit der Butter vermischen und weitere 5–10 Min. bei 160 °C Umluft nachziehen lassen.",
+"Mit Puderzucker und Mus/Marmelade servieren."
+],
+"tm": "Eischnee separat schlagen; Teig 15 Sek./Stufe 4 verrühren, im Ofen backen.",
+"nutrition": [
+390,
+10,
+39,
+21
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 1,
+"freeze": false,
+"tip": "Frisch am besten; Reste 1–2 Tage gekühlt.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "aprikosen-crumble",
+"title": "Aprikosen-Crumble",
+"categoryId": "suesses",
+"servings": 6,
+"minutes": 45,
+"ingredients": [
+"300–400 g Aprikosen",
+"2 EL Amaretto",
+"1–2 EL Vanillezucker",
+"130 g Mehl",
+"50 g gemahlene Nüsse",
+"130 g weiche Butter",
+"70 g Zucker",
+"Eis"
+],
+"steps": [
+"Aprikosen mit Amaretto und Vanillezucker mischen und in die Form (UltraPro 2,0 l) geben.",
+"Streuselzutaten zu Streuseln verarbeiten und verteilen.",
+"Bei 200 °C Ober-/Unterhitze 10 Min. mit Deckel, dann ca. 20 Min. ohne Deckel backen.",
+"Mit Eis servieren."
+],
+"tm": "Streusel 8 Sek./Stufe 5–6 krümelig mixen; im Ofen backen.",
+"nutrition": [
+440,
+6,
+43,
+27
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 1,
+"freeze": false,
+"tip": "Lässt sich laut Kochbuch gut vorbereiten; Streusel am besten frisch knusprig backen.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "gabys-haehnchen-nuggets",
+"title": "Gabys Hähnchen-Nuggets",
+"categoryId": "ofen",
+"servings": 4,
+"minutes": 35,
+"ingredients": [
+"600 g Hähnchenbrust",
+"150 ml Milch",
+"1 TL Salz",
+"2 TL Paprikapulver",
+"2 TL Currypulver",
+"75 g ungezuckerte Cornflakes",
+"50 g Butter"
+],
+"steps": [
+"Hähnchen in Stücke schneiden, mit Milch übergießen und ziehen lassen.",
+"Cornflakes zerbröseln; Fleisch abtropfen lassen (Milch verwerfen), mit Gewürzen einreiben und in Cornflakes wenden.",
+"Dachziegelartig in die Form (UltraPro 3,3 l) schichten, Butterstückchen verteilen und ohne Deckel bei 200 °C Umluft 25 Min. garen."
+],
+"tm": "Cornflakes 3 Sek./Stufe 5 zerkleinern; im Ofen backen.",
+"nutrition": [
+410,
+39,
+24,
+17
+],
+"labels": [
+"High Protein"
+],
+"days": 2,
+"freeze": false,
+"tip": "Im Ofen oder Airfryer kurz wieder aufknuspern.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "kalorienarme-spaetzle-pfanne",
+"title": "Kalorienarme Spätzle Pfanne",
+"categoryId": "pfanne",
+"servings": 2,
+"minutes": 20,
+"ingredients": [
+"300 g Spätzle",
+"125 g Hähnchenbrustfilet",
+"170 g Paprika",
+"125 g Champignons",
+"100 g Brokkoli",
+"200–250 ml Gemüsebrühe",
+"40 g Balance Frischkäse",
+"20 g Zwiebel",
+"10 g Speisestärke",
+"8 g Ghee/Butterschmalz",
+"5 g Paprikagewürz",
+"Schnittlauch",
+"Salz",
+"Pfeffer",
+"Knoblauchgranulat"
+],
+"steps": [
+"Hähnchen in Ghee/Butterschmalz und Gewürzen scharf anbraten.",
+"Gemüse dazugeben und bei mittlerer Hitze 5–8 Min. mitbraten.",
+"Speisestärke in der Gemüsebrühe auflösen und alles damit ablöschen.",
+"Frischkäse unterrühren.",
+"Spätzle dazugeben, nochmals kurz kochen und mit Gewürzen abschmecken."
+],
+"tm": "Zwiebel 3 Sek./Stufe 6, Brühe & Stärke 5 Sek./Stufe 4 mischen; Pfannengericht klassisch anbraten.",
+"nutrition": [
+474,
+30,
+52,
+14
+],
+"labels": [
+"High Protein"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "high-protein-frischkaese-chicken",
+"title": "High Protein Frischkäse Chicken",
+"categoryId": "ofen",
+"servings": 2,
+"minutes": 30,
+"ingredients": [
+"280 g Hähnchen",
+"70 g Frischkäse",
+"40 g Zwiebel",
+"250 ml Kochsahne",
+"50 ml Wasser",
+"Salz",
+"Pfeffer",
+"Currypulver",
+"Garam Masala Gewürz",
+"Chiliflocken",
+"Petersilie"
+],
+"steps": [
+"Hähnchen würzen und die Zwiebel dazugeben.",
+"Kochsahne, Wasser und Frischkäse verquirlen und mit dem Hähnchen in eine Auflaufform geben.",
+"Bei 180 °C Heißluft 25 Min. backen (zwischendurch testen, ob das Fleisch gar ist).",
+"Mit Petersilie und Chiliflocken toppen."
+],
+"tm": "Soße (Kochsahne, Wasser, Frischkäse) 10 Sek./Stufe 4 verrühren; im Ofen backen.",
+"nutrition": [
+313,
+36,
+8,
+15
+],
+"labels": [
+"High Protein"
+],
+"days": 3,
+"freeze": false,
+"tip": "Ideal mit Reis/Nudeln zum Aufwärmen.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "meal-prep-couscous-salat",
+"title": "Meal Prep Couscous Salat",
+"categoryId": "salate",
+"servings": 1,
+"minutes": 15,
+"ingredients": [
+"120 g Perlcouscous",
+"80 g Salat",
+"200 g Gurke",
+"100 g Radieschen",
+"100 g Tomate",
+"80 g Avocado",
+"60 g Feta light",
+"30 g Pickled Onions",
+"20 g Salatkerne",
+"½ Orange",
+"10 ml Olivenöl",
+"20–30 ml Pickled-Veggie-Sud",
+"Salz & Pfeffer"
+],
+"steps": [
+"Perlcouscous nach Packungsanweisung garen und abkühlen lassen.",
+"Gemüse würfeln/schneiden, mit Salat, Feta, Pickled Onions und Salatkernen anrichten.",
+"Dressing verrühren und separat mitnehmen oder kurz vor dem Essen darübergeben."
+],
+"tm": "Dressing 10 Sek./Stufe 4 verrühren.",
+"nutrition": [
+500,
+18,
+49,
+23
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Dressing & Avocado am besten frisch zugeben.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "halloumi-mango-curry",
+"title": "Halloumi Mango Curry",
+"categoryId": "pfanne",
+"servings": 1,
+"minutes": 20,
+"ingredients": [
+"200 g Asia Wok Gemüse",
+"100 g Mango",
+"75 g Halloumi",
+"50 ml Kokosmilch",
+"150 ml Gemüsebrühe",
+"5 g rote Currypaste",
+"Speisestärke",
+"Salz",
+"Pfeffer",
+"Curry",
+"Chili"
+],
+"steps": [
+"Halloumi würfeln und (ohne Öl) knusprig anbraten, dann aus der Pfanne nehmen.",
+"Wok-Gemüse mit der Currypaste 5–8 Min. anbraten.",
+"In der Zwischenzeit Mango mit Kokosmilch pürieren.",
+"Gemüse mit dem Mango-Mix und der Gemüsebrühe ablöschen und ca. 10 Min. köcheln lassen; ggf. mit etwas Stärke andicken.",
+"Würzen und Halloumi wieder unterrühren."
+],
+"tm": "Mango & Kokosmilch 15 Sek./Stufe 8 pürieren.",
+"nutrition": [
+532,
+22,
+30,
+35
+],
+"labels": [
+"High Protein",
+"Vegetarisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "carrot-cake-baked-oats",
+"title": "Carrot Cake Baked Oats",
+"categoryId": "fruehstueck",
+"servings": 1,
+"minutes": 35,
+"ingredients": [
+"100 g  Banane",
+"140 ml Milch",
+"40 g Haferflocken",
+"50 g Karotte",
+"15 g  Vanille-Proteinpulver",
+"20 g Walnüsse",
+"1/2 TL Zimt",
+"10 ml Ahornsirup",
+"100 g Skyr",
+"30 g Balance Frischkäse",
+"Vanille-Essenz",
+"Süße"
+],
+"steps": [
+"Nüsse hacken (etwas für die Deko aufheben), Banane zerdrücken, Karotte raspeln und mit den restlichen Teigzutaten vermengen.",
+"Ca. 30 Min. bei 180 °C backen.",
+"Währenddessen Skyr mit Frischkäse und Vanille-Essenz verrühren und kaltstellen.",
+"Kuchen abkühlen lassen (am besten ein paar Stunden oder über Nacht), mit Frosting bestreichen und mit Nüssen toppen."
+],
+"tm": "Karotte 4 Sek./Stufe 5 raspeln, restliche Teigzutaten 10 Sek./Stufe 4 unterrühren.",
+"nutrition": [
+299,
+17,
+31,
+11
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 3,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "griess-auflauf",
+"title": "Grieß Auflauf",
+"categoryId": "suesses",
+"servings": 1,
+"minutes": 40,
+"ingredients": [
+"500 g Magerquark oder Skyr",
+"2 Bio-Eier",
+"100 g TK-Sauerkirschen",
+"70 g Grieß",
+"8 g Backpulver",
+"Süße und Zitronensaft"
+],
+"steps": [
+"Eier trennen und Eiweiß steif schlagen.",
+"Eigelb mit Quark vermengen, nach Belieben süßen und etwas Zitronensaft zugeben.",
+"Grieß mit Backpulver mischen, unter den Quark rühren und das Eiweiß Stück für Stück unterheben.",
+"In eine Form geben, mit Kirschen toppen und ca. 30 Min. bei 200 °C Ober-/Unterhitze backen."
+],
+"tm": "Eiweiß separat steif schlagen; Quarkmasse 15 Sek./Stufe 4 verrühren.",
+"nutrition": [
+406,
+42,
+39,
+8
+],
+"labels": [
+"High Protein",
+"Vegetarisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "grated-halloumi-pita",
+"title": "Grated Halloumi Pita",
+"categoryId": "pfanne",
+"servings": 1,
+"minutes": 10,
+"ingredients": [
+"1 Pita-Brot",
+"50 g Halloumi",
+"30 g Hummus",
+"20 g Rucola",
+"15 g Preiselbeeren im Glas",
+"5 ml Balsamico-Creme",
+"Granatapfelkerne und Kräuter"
+],
+"steps": [
+"Pitabrot nach Packungsanweisung aufbacken.",
+"Halloumi grob reiben und (ohne Öl) in einer beschichteten Pfanne knusprig anbraten.",
+"Brot mit Hummus bestreichen, mit Rucola, Halloumi und Preiselbeeren füllen und mit Balsamico-Creme toppen."
+],
+"tm": "",
+"nutrition": [
+479,
+21,
+52,
+19
+],
+"labels": [
+"10 Min.",
+"High Protein",
+"Vegetarisch"
+],
+"days": 1,
+"freeze": false,
+"tip": "Frisch zubereiten.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "crispy-kroketten-salad",
+"title": "Crispy Kroketten Salad",
+"categoryId": "salate",
+"servings": 1,
+"minutes": 20,
+"ingredients": [
+"150 g Kroketten",
+"150 g Gurke",
+"50 g Feta light",
+"10 g Dill",
+"5 ml Olivenöl",
+"Zitronensaft",
+"Salz & Pfeffer"
+],
+"steps": [
+"Kroketten ca. 30 Min. antauen lassen, mit einem Glas auf einem Backblech zerquetschen und bei 200 °C Umluft ca. 15 Min. im Ofen oder in der Heißluftfritteuse goldbraun backen.",
+"Gurke in feine Scheiben raspeln, Dill hacken und Feta dazubröseln.",
+"Mit Olivenöl, Zitronensaft und Gewürzen vermengen, dann die Kroketten unterheben."
+],
+"tm": "",
+"nutrition": [
+422,
+15,
+42,
+20
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 1,
+"freeze": false,
+"tip": "Frisch genießen, damit die Kroketten knusprig bleiben.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "blended-snickers-oats",
+"title": "Blended Snickers Oats",
+"categoryId": "fruehstueck",
+"servings": 3,
+"minutes": 10,
+"ingredients": [
+"150 g Banane",
+"90 ml Milch",
+"75 g Haferflocken",
+"60 g neutrales Whey",
+"36 g Erdnussbutterpulver",
+"Wasser",
+"24 g Zartbitterschokolade",
+"15 g Erdnüsse"
+],
+"steps": [
+"Alle Basis-Zutaten im Mixer pürieren (Wasser langsam bis zur gewünschten Konsistenz zugeben) und auf 3 Gläser verteilen.",
+"Schokolade schmelzen, darauf verteilen und mit gehackten Erdnüssen bestreuen."
+],
+"tm": "Basis 20–30 Sek./Stufe 8–9 fein mixen.",
+"nutrition": [
+349,
+29,
+34,
+9
+],
+"labels": [
+"High Protein"
+],
+"days": 3,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "schinken-nudeln-zum-abnehmen",
+"title": "Schinken Nudeln zum Abnehmen",
+"categoryId": "ofen",
+"servings": 2,
+"minutes": 35,
+"ingredients": [
+"180 g Nudeln",
+"2 Bio-Eier",
+"250 g Blumenkohl",
+"100 g Putenbrust-Aufschnitt",
+"100 g cremiger Skyr",
+"75 ml Milch",
+"75 ml Wasser",
+"50 g Streukäse light",
+"30 g Zwiebel",
+"Salz & Pfeffer"
+],
+"steps": [
+"Nudeln bissfest vorkochen und mit Putenbrust, Blumenkohl und Zwiebel in eine Auflaufform geben.",
+"Eier, Milch, Wasser, Skyr und Gewürze miteinander verquirlen und über den Nudeln verteilen.",
+"Käse drüberstreuen und ca. 25 Min. bei 175 °C Heißluft backen."
+],
+"tm": "Guss (Eier, Milch, Wasser, Skyr, Gewürze) 10 Sek./Stufe 4 verquirlen; im Ofen backen.",
+"nutrition": [
+622,
+40,
+77,
+16
+],
+"labels": [
+"High Protein"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gut aufwärmbar.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "erdbeer-pistazien-protein-tiramisu",
+"title": "Erdbeer Pistazien Protein Tiramisu",
+"categoryId": "suesses",
+"servings": 1,
+"minutes": 10,
+"ingredients": [
+"25 g Löffelbiskuit",
+"125 g cremiger Skyr",
+"100 g Erdbeeren",
+"5 g Pistazien",
+"8 g Pistaziencreme",
+"Süße"
+],
+"steps": [
+"Löffelbiskuit, Skyr, Erdbeeren, Pistaziencreme und gehackte Pistazien schichtweise anrichten (optional mit regulärem Skyr mischen) und am besten ein paar Stunden oder über Nacht durchziehen lassen."
+],
+"tm": "",
+"nutrition": [
+326,
+16,
+32,
+14
+],
+"labels": [
+"High Protein"
+],
+"days": 1,
+"freeze": false,
+"tip": "Löffelbiskuit wird weich.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "bananenpudding",
+"title": "Bananenpudding",
+"categoryId": "suesses",
+"servings": 2,
+"minutes": 10,
+"ingredients": [
+"1/2 Packung Vanillepudding",
+"250 ml Milch",
+"250 g griechischer Joghurt fettarm",
+"150 g Banane",
+"50 g Eierplätzchen/Löffelbiskuits"
+],
+"steps": [
+"Pudding mit Milch anrühren und den Joghurt unterrühren.",
+"Alles mit Banane und Eierplätzchen/Löffelbiskuits in eine Auflaufform schichten und über Nacht (oder mindestens ein paar Stunden) kaltstellen."
+],
+"tm": "Pudding & Milch 15 Sek./Stufe 4 verrühren, Joghurt 10 Sek./Stufe 3 unterheben.",
+"nutrition": [
+364,
+18,
+62,
+4
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "schlemmerfilet-mit-reis-und-gemuese",
+"title": "Schlemmerfilet mit Reis und Gemüse",
+"categoryId": "ofen",
+"servings": 2,
+"minutes": 45,
+"ingredients": [
+"1 Schlemmerfilet Spargel",
+"120 g Reis",
+"240 ml Gemüsebrühe",
+"300 g Buttergemüse"
+],
+"steps": [
+"Reis, Gemüse und Brühe in eine Auflaufform geben, das Schlemmerfilet darauflegen und ca. 45 Min. bei 180 °C Heißluft backen."
+],
+"tm": "",
+"nutrition": [
+544,
+28,
+62,
+20
+],
+"labels": [
+"Fisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "quark-kaeulchen",
+"title": "Quark Käulchen",
+"categoryId": "pfanne",
+"servings": 1,
+"minutes": 20,
+"ingredients": [
+"150 g Magerquark",
+"40 g Dinkelmehl",
+"1 Ei",
+"Süße",
+"5 ml Öl"
+],
+"steps": [
+"Quark, Mehl, Ei und Süße zu einem Teig verrühren, kleine Käulchen formen und in Öl goldbraun ausbacken."
+],
+"tm": "Teig 15 Sek./Stufe 4 verrühren; in der Pfanne ausbacken.",
+"nutrition": [
+357,
+29,
+53,
+11
+],
+"labels": [
+"High Protein",
+"Vegetarisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "In der Pfanne kurz erwärmen.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "kartoffel-gemuese-gratin",
+"title": "Kartoffel Gemüse Gratin",
+"categoryId": "ofen",
+"servings": 2,
+"minutes": 50,
+"ingredients": [
+"250 g Kartoffeln",
+"450 g Kaisergemüse",
+"3 Eier",
+"150 g Hüttenkäse",
+"50 g Streukäse light",
+"Salz",
+"Pfeffer",
+"Muskatnuss",
+"Kräuter"
+],
+"steps": [
+"Kartoffeln 10–15 Min. vorgaren.",
+"Eier und Hüttenkäse für die Soße mixen, über Kartoffeln und Gemüse in einer Form verteilen, mit Käse bestreuen und ca. 35 Min. bei 175 °C Heißluft backen."
+],
+"tm": "Eier & Hüttenkäse 15 Sek./Stufe 5 mixen; im Ofen backen.",
+"nutrition": [
+428,
+34,
+30,
+18
+],
+"labels": [
+"High Protein",
+"Vegetarisch"
+],
+"days": 3,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "butter-chickpeas",
+"title": "Butter Chickpeas",
+"categoryId": "pfanne",
+"servings": 1,
+"minutes": 20,
+"ingredients": [
+"220 g Kichererbsen",
+"200 g stückige Tomaten",
+"125 g griechischer Joghurt",
+"20 g Zwiebel",
+"5 ml Ghee/Butterschmalz",
+"Salz",
+"Pfeffer",
+"Paprikapulver",
+"Garam Masala",
+"Kreuzkümmel",
+"Chili",
+"Frühlingszwiebel",
+"schwarzer Sesam",
+"Schuss Kokosmilch oder Fladenbrot"
+],
+"steps": [
+"Zwiebel und Kichererbsen mit Gewürzen kurz anbraten, Tomatensoße zugeben und kurz köcheln lassen.",
+"Von der Platte nehmen, kurz abkühlen lassen (damit nichts gerinnt) und griechischen Joghurt unterrühren."
+],
+"tm": "Zwiebel 3 Sek./Stufe 6; Kichererbsen & Tomaten 8 Min./98 °C/Linkslauf/Stufe 1, Joghurt abgekühlt unterheben.",
+"nutrition": [
+424,
+28,
+46,
+10
+],
+"labels": [
+"High Protein",
+"Vegetarisch"
+],
+"days": 3,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "bohnen-shakshuka",
+"title": "Bohnen Shakshuka",
+"categoryId": "pfanne",
+"servings": 1,
+"minutes": 20,
+"ingredients": [
+"2 Eier",
+"210 g weiße Riesenbohnen",
+"150 g Tomatensoße",
+"75 ml Wasser",
+"10 g Zwiebel",
+"5 ml Öl",
+"Salz",
+"Pfeffer"
+],
+"steps": [
+"Zwiebel kurz anbraten, Bohnen, Tomatensoße und Wasser zugeben und kurz köcheln lassen.",
+"Mulden formen, Eier hineinschlagen und mit Deckel bis zur gewünschten Garstufe stocken lassen."
+],
+"tm": "Soße & Bohnen vorgaren; Eier in der Pfanne mit Deckel stocken lassen.",
+"nutrition": [
+551,
+33,
+43,
+24
+],
+"labels": [
+"High Protein",
+"Vegetarisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "pannacotta-fuer-10-kleine-glaeschen",
+"title": "Pannacotta (für 10 kleine Gläschen)",
+"categoryId": "suesses",
+"servings": 10,
+"minutes": 15,
+"ingredients": [
+"1 l Sahne",
+"135 g Zucker",
+"1 Vanilleschote",
+"1 Päckchen Bourbon-Vanillezucker",
+"6 Blatt Gelatine"
+],
+"steps": [
+"Gelatine einzeln in kaltem Wasser einweichen.",
+"Sahne und Vanilleschote aufkochen, Vanillezucker, Zucker und ausgedrückte Gelatine einrühren und 3–5 Min. unter Rühren kochen lassen.",
+"In Gläschen füllen und 3–5 Std. kaltstellen."
+],
+"tm": "Sahne, Zucker & Vanille 7 Min./100 °C/Stufe 2, Gelatine 20 Sek./Stufe 3 einrühren.",
+"nutrition": null,
+"labels": [],
+"days": 3,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "mueslikugeln-mit-kokosflocken",
+"title": "Müslikugeln mit Kokosflocken",
+"categoryId": "suesses",
+"servings": 20,
+"minutes": 20,
+"ingredients": [
+"1/2 Banane",
+"100 g zarte Haferflocken",
+"2 EL Rosinen",
+"50 g gemahlene Haselnüsse",
+"1 EL gemahlene Mandeln",
+"1 EL Honig",
+"1 EL Milch",
+"30 g Kokosraspel"
+],
+"steps": [
+"Banane zerdrücken, restliche Zutaten bis auf die Milch zu einem formbaren Teig verarbeiten (bei Bedarf wenig Milch ergänzen).",
+"Walnussgroße Kugeln formen, in Kokosflocken wälzen und luftdicht kühlen."
+],
+"tm": "15 Sek./Stufe 5 zu einem formbaren Teig verarbeiten.",
+"nutrition": [
+73,
+2,
+6,
+4
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 2,
+"freeze": true,
+"tip": "Einige Tage gekühlt haltbar, laut Buch sehr gut einfrierbar.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "paprika-champignons-filet-topf",
+"title": "Paprika-Champignons-Filet-Topf",
+"categoryId": "pfanne",
+"servings": 2,
+"minutes": 30,
+"ingredients": [
+"300 g Schweinefilet",
+"30 g roher Schinken",
+"1/2 Zwiebel",
+"1 TL Tomatenmark",
+"150 g frische Pilze",
+"1 Paprika",
+"100 ml Kaffeesahne",
+"150 ml Wasser",
+"1 TL gekörnte Gemüsebrühe",
+"1 TL Speisestärke",
+"1 EL Salz",
+"Pfeffer",
+"Paprika",
+"Chili"
+],
+"steps": [
+"Pilze vierteln, Zwiebel fein würfeln, Paprika und Fleisch/Schinken in ca. 1 cm große Stücke schneiden.",
+"Fleisch in Scheiben anbraten, Zwiebel, Schinken und Tomatenmark mitrösten, Pilze und Paprika zugeben.",
+"Wasser und Brühe aufkochen, Stärke in Kaffeesahne einrühren, binden und ca. 10 Min. fertig garen."
+],
+"tm": "Zwiebel 3 Sek./Stufe 6; Fleisch separat anbraten, Soße 10 Min./98 °C/Linkslauf/Stufe 1.",
+"nutrition": [
+315,
+44,
+15,
+8
+],
+"labels": [
+"High Protein"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "fleischkuechle",
+"title": "Fleischküchle",
+"categoryId": "ofen",
+"servings": 2,
+"minutes": 40,
+"ingredients": [
+"100 g Rinderhackfleisch",
+"40 g Karotten",
+"40 g Knollensellerie",
+"40 g Zwiebel",
+"70 g Magerquark",
+"1 Ei",
+"30 g Haferflocken",
+"1 TL Senf",
+"Salz",
+"Pfeffer",
+"Basilikum",
+"Oregano"
+],
+"steps": [
+"Zwiebel, Karotten und Sellerie fein würfeln.",
+"Fleisch und Gemüsewürfel anbraten und abkühlen lassen.",
+"Mit Quark, Ei, Haferflocken und Gewürzen vermengen.",
+"Hände anfeuchten, 4 Bratlinge formen und auf ein mit Backpapier belegtes Blech legen; bei 180 °C ca. 20 Min. garen."
+],
+"tm": "Zwiebel & Gemüse 4 Sek./Stufe 6 zerkleinern; Hack & Gemüse anbraten, restliche Zutaten kurz unterheben.",
+"nutrition": [
+248,
+21,
+11,
+14
+],
+"labels": [
+"High Protein"
+],
+"days": 2,
+"freeze": false,
+"tip": "Auch für Grill/OptiGrill geeignet.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "linsenbolognese",
+"title": "Linsenbolognese",
+"categoryId": "pfanne",
+"servings": 2,
+"minutes": 50,
+"ingredients": [
+"1 Zwiebel",
+"2 Knoblauchzehen",
+"50 g Champignons",
+"2 Karotten",
+"1 TL Rapsöl",
+"2 EL Tomatenmark",
+"1 TL Zucker",
+"80 g Belugalinsen",
+"250 g passierte Tomaten",
+"150 g Gemüsebrühe",
+"1 TL Salz",
+"1/2 Lorbeerblatt",
+"Rosmarin",
+"Pfeffer"
+],
+"steps": [
+"Zwiebel, Knoblauch, Champignons und Karotten in sehr kleine Würfel schneiden.",
+"In Rapsöl ca. 10 Min. dünsten.",
+"Tomatenmark unterrühren, Zucker zugeben und ca. 2 Min. leicht karamellisieren lassen.",
+"Gewaschene Linsen, passierte Tomaten, Brühe, Salz, Lorbeer und Rosmarin zugeben, aufkochen und zugedeckt bei kleiner Hitze ca. 30 Min. köcheln lassen."
+],
+"tm": "Zwiebel, Knoblauch, Pilze & Karotten 5 Sek./Stufe 6 zerkleinern; 30 Min./98 °C/Linkslauf/Stufe 1 köcheln.",
+"nutrition": [
+269,
+13,
+36,
+6
+],
+"labels": [
+"High Protein",
+"Vegetarisch"
+],
+"days": 3,
+"freeze": false,
+"tip": "Reste lassen sich laut Tipp auch mit Hefe/Haferflocken als Brotaufstrich nutzen.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "chili-sin-carne",
+"title": "Chili sin Carne",
+"categoryId": "pfanne",
+"servings": 2,
+"minutes": 35,
+"ingredients": [
+"70 g Paprika",
+"1 Knoblauchzehe",
+"1 kleine Zwiebel",
+"2 EL Tomatenmark",
+"100 ml Gemüsebrühe",
+"400 g stückige Tomaten",
+"125 g Kidneybohnen",
+"125 g weiße Bohnen",
+"140 g Mais",
+"1 TL Senf",
+"Salz",
+"Pfeffer",
+"Paprikapulver",
+"Chilipulver",
+"Kreuzkümmel"
+],
+"steps": [
+"Paprika würfeln, Knoblauch und Zwiebel fein hacken.",
+"Tomatenmark im Topf rösten, Knoblauch, Paprika und Zwiebel ca. 5 Min. dünsten.",
+"Mit Brühe ablöschen, stückige Tomaten, abgetropfte Bohnen, Mais, Chili, Salz, Senf und Paprika zugeben.",
+"Abgedeckt 20 Min. leicht köcheln lassen, mit Kreuzkümmel und Pfeffer abschmecken."
+],
+"tm": "Gemüse 4 Sek./Stufe 6 zerkleinern; 20 Min./98 °C/Linkslauf/Stufe 1 köcheln.",
+"nutrition": [
+240,
+14,
+32,
+2
+],
+"labels": [
+"High Protein",
+"Vegetarisch"
+],
+"days": 3,
+"freeze": true,
+"tip": "Sehr gut einfrierbar.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "spinat-lachslasagne",
+"title": "Spinat-Lachslasagne",
+"categoryId": "ofen",
+"servings": 2,
+"minutes": 50,
+"ingredients": [
+"300 g Blattspinat",
+"1 Zwiebel",
+"1 Knoblauchzehe",
+"100 g Frischkäse",
+"175 ml Milch",
+"80 ml Gemüsebrühe",
+"1 EL Tomatenmark",
+"200 g Lachsfilet",
+"30 g geriebener Parmesan",
+"6 Lasagneplatten",
+"Salz",
+"Pfeffer",
+"Muskatnuss",
+"~1 EL Mehl"
+],
+"steps": [
+"Spinat waschen/abtropfen lassen, Zwiebel und Knoblauch fein hacken und andünsten, Spinat kurz mitdünsten.",
+"Für die Sauce Mehl anschwitzen, mit Milch und Brühe einrühren, Tomatenmark zugeben, 3 Min. köcheln, Frischkäse und halben Parmesan unterrühren.",
+"Lachs in Streifen schneiden.",
+"Spinat, Lachs, Sauce und Lasagneplatten schichten (Sauce als Abschluss), restlichen Parmesan darüber streuen und bei 200 °C 30–40 Min. backen."
+],
+"tm": "Zwiebel & Knoblauch 3 Sek./Stufe 6; Sauce 6 Min./90 °C/Stufe 3 anrühren.",
+"nutrition": [
+506,
+41,
+52,
+13
+],
+"labels": [
+"Fisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Platten stets mit Sauce bedecken.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "schinken-gnocchi-pfanne",
+"title": "Schinken-Gnocchi-Pfanne",
+"categoryId": "pfanne",
+"servings": 2,
+"minutes": 25,
+"ingredients": [
+"100 g Schinken",
+"1 Zwiebel",
+"100 ml Kondensmilch",
+"100 ml Wasser",
+"1 EL Frischkäse",
+"1 EL saure Sahne",
+"300 g Gnocchi",
+"1 Frühlingszwiebel",
+"1/2 Paprika",
+"Salz",
+"Pfeffer"
+],
+"steps": [
+"Zwiebel würfeln und in einer beschichteten Pfanne ohne Öl andünsten.",
+"Paprika würfeln, Frühlingszwiebel in Ringe schneiden.",
+"Schinken anbraten, Paprika und Frühlingszwiebel kurz mitschmoren.",
+"Kondensmilch und Wasser angießen, Gnocchi zugeben und ca. 5 Min. köcheln.",
+"Saure Sahne und Frischkäse einrühren und abschmecken."
+],
+"tm": "Zwiebel 3 Sek./Stufe 6; Gnocchi & Flüssigkeit 5 Min./98 °C/Linkslauf/Stufe 1.",
+"nutrition": [
+418,
+20,
+60,
+14
+],
+"labels": [
+"High Protein"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "kohlrabi-apfel-salat",
+"title": "Kohlrabi-Apfel-Salat",
+"categoryId": "salate",
+"servings": 2,
+"minutes": 15,
+"ingredients": [
+"1 kleiner Apfel",
+"1 Kohlrabi",
+"3/4 EL Zitronensaft",
+"10 g gehackte Mandeln",
+"Petersilie",
+"1 EL Miracel Whip Balance",
+"3/4 TL Meerrettich",
+"3/4 EL Rapsöl",
+"100 g Naturjoghurt",
+"1 Zehe Knoblauch",
+"Salz",
+"Pfeffer"
+],
+"steps": [
+"Apfel und Kohlrabi in dünne Streifen schneiden und mit Zitronensaft beträufeln.",
+"Knoblauch fein hacken.",
+"Dressing aus Miracel Whip, Meerrettich, Öl, Joghurt, Knoblauch, Salz und Pfeffer verrühren, mit Apfel- und Kohlrabistreifen mischen und mit Petersilie garnieren."
+],
+"tm": "Dressing 10 Sek./Stufe 4 verrühren.",
+"nutrition": [
+151,
+5,
+15,
+7
+],
+"labels": [
+"10 Min.",
+"Vegetarisch"
+],
+"days": 1,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "feldsalat-mit-pilzen-und-kuerbiskernen",
+"title": "Feldsalat mit Pilzen und Kürbiskernen",
+"categoryId": "salate",
+"servings": 2,
+"minutes": 15,
+"ingredients": [
+"75 g Feldsalat",
+"100 g Champignons",
+"1 TL Zitronensaft",
+"1 Bund Petersilie",
+"1 EL Kürbiskerne oder Sesam",
+"1/2 Zehe Knoblauch",
+"1 EL Essig",
+"1 TL Rapsöl",
+"1 EL Wasser",
+"1 TL Senf",
+"3/4 TL Salz",
+"Pfeffer"
+],
+"steps": [
+"Feldsalat putzen, Pilze halbieren/vierteln und mit Zitronensaft mischen.",
+"Kürbiskerne in trockener Pfanne rösten.",
+"Pilze 2 Min. anbraten, Petersilie und Knoblauch kurz unterrühren.",
+"Dressing verrühren, mit Feldsalat mischen und mit Pilzen sowie Kernen anrichten."
+],
+"tm": "Dressing 10 Sek./Stufe 4 verrühren.",
+"nutrition": [
+90,
+5,
+6,
+2
+],
+"labels": [
+"10 Min.",
+"Vegetarisch"
+],
+"days": 1,
+"freeze": false,
+"tip": "Frisch anrichten; Pilze und Dressing getrennt aufbewahren.",
+"by": "EasyPrep",
+"ref": "Kochbuch-Foto"
+},
+{
+"id": "schaschlikpfanne",
+"title": "Schaschlikpfanne",
+"categoryId": "klassiker",
+"servings": 20,
+"minutes": 60,
+"ingredients": [
+"2,5 kg Schweinefleisch",
+"1,2 kg Bauchspeck",
+"1,5 kg Paprikaschoten",
+"1,5 kg Zwiebeln",
+"4 Dosen geschälte Tomaten",
+"1 Flasche Heinz Curry-Ketchup",
+"Öl",
+"Wasser nach Bedarf",
+"Curry",
+"Paprika rosenscharf",
+"Pfeffer",
+"Salz"
+],
+"steps": [
+"Fleisch, Speck, Paprika und Zwiebeln klein würfeln.",
+"Speck im Bräter anbraten, Fleisch anbraten und herausnehmen.",
+"Paprika und Zwiebeln anschwitzen, Fleisch zurückgeben, Ketchup, Tomaten und Gewürze untermischen.",
+"Mit Deckel schmoren, öfter umrühren, abschmecken und bei Bedarf binden."
+],
+"tm": "",
+"nutrition": null,
+"labels": [
+"High Protein"
+],
+"days": 3,
+"freeze": true,
+"tip": "Sehr gut portionsweise einfrierbar.",
+"by": "EasyPrep",
+"ref": "Rezeptblatt"
+},
+{
+"id": "fettuccine-mit-pesto-knusprigem-haehnchen",
+"title": "Fettuccine mit Pesto & knusprigem Hähnchen",
+"categoryId": "pasta",
+"servings": 2,
+"minutes": 25,
+"ingredients": [
+"250 g Hähnchenbrustfilet",
+"270 g Fettuccine",
+"1 Knoblauchzehe",
+"Basilikum/Oregano",
+"24 ml Basilikumpaste",
+"20 g Sonnenblumenkerne",
+"20 g Hartkäse",
+"25 g Mayonnaise",
+"25 g Semmelbrösel",
+"8 g Hühnerbrühe",
+"8,5 g körniger Senf",
+"Öl/Olivenöl",
+"Salz",
+"Pfeffer",
+"Wasser"
+],
+"steps": [
+"Fettuccine in Salzwasser bissfest garen (Kochwasser auffangen).",
+"Hähnchen in Streifen schneiden, mit Senf, Mayonnaise, Salz & Pfeffer mischen und in Semmelbröseln + Oregano panieren.",
+"Sonnenblumenkerne rösten und mit Basilikum, Basilikumpaste, Knoblauch, Hartkäse, Brühe, Öl, 1 TL Essig und Kochwasser zu Pesto mixen.",
+"Hähnchen in Öl anbraten, mit Pesto und Pasta vermengen."
+],
+"tm": "Pesto 15 Sek./Stufe 7 mixen; Pasta & Hähnchen klassisch zubereiten.",
+"nutrition": [
+1053,
+55,
+111,
+43
+],
+"labels": [
+"High Protein"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "Rezeptkarte"
+},
+{
+"id": "spaetzlepfanne-mit-wirsing-hackfleisch",
+"title": "Spätzlepfanne mit Wirsing & Hackfleisch",
+"categoryId": "pfanne",
+"servings": 2,
+"minutes": 25,
+"ingredients": [
+"250 g Gemischte Hackfleischzubereitung",
+"150 g frische Eierspätzle",
+"200 g Wirsing",
+"1 Frühlingszwiebel",
+"20 g Hartkäse",
+"5 g Gewürzmischung",
+"2 g Paprika",
+"Öl",
+"Butter",
+"Kochsahne",
+"Salz",
+"Pfeffer",
+"Wasser"
+],
+"steps": [
+"Frühlingszwiebel in weißen und grünen Teil trennen.",
+"Spätzle in Öl und Butter goldbraun anbraten.",
+"Parallel Hackfleisch, weiße Frühlingszwiebelringe und Wirsing scharf anbraten.",
+"Mit Kochsahne und Wasser ablöschen, Muskat und Paprika einrühren, Hartkäse einkochen lassen.",
+"Spätzle unterheben, abschmecken und mit grünen Zwiebeln toppen."
+],
+"tm": "Frühlingszwiebel 3 Sek./Stufe 6; Pfannengericht klassisch anbraten.",
+"nutrition": [
+1002,
+34,
+66,
+61
+],
+"labels": [
+"High Protein"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "Rezeptkarte"
+},
+{
+"id": "udon-pfanne-mit-gochujang-pangasius",
+"title": "Udon-Pfanne mit Gochujang & Pangasius",
+"categoryId": "pfanne",
+"servings": 2,
+"minutes": 20,
+"ingredients": [
+"440 g Udon-Nudeln",
+"240 g Pangasius",
+"1 Brokkoli",
+"150 g Radieschen",
+"1 Frühlingszwiebel",
+"25 g Gochujang",
+"20 ml BBQ-Soße",
+"10 g Ingwerpaste",
+"12,5 ml Sojasoße",
+"1 Knoblauchzehe",
+"2 g Gewürzmischung „Hello Paprika“",
+"Öl",
+"Wasser",
+"Salz",
+"Pfeffer",
+"Weißweinessig",
+"Honig"
+],
+"steps": [
+"Brokkoli schneiden, Radieschen vierteln/halbieren, Frühlingszwiebel trennen.",
+"Brokkoli, weißen Teil der Frühlingszwiebel und Radieschen in Öl 4 Min. anbraten.",
+"Parallel Gochujang, BBQ-Soße, Ingwerpaste, halbe Sojasoße, Essig, Salz, Pfeffer, Knoblauch und 100 ml Wasser verrühren.",
+"Mit 50 ml Wasser ablöschen, Nudeln und Soße einköcheln lassen.",
+"Fisch in zweiter Pfanne 2–3 Min. je Seite braten, mit Paprika würzen und mit Honig glasieren.",
+"Mit grünem Teil der Frühlingszwiebel anrichten."
+],
+"tm": "Soße 10 Sek./Stufe 4 verrühren; Pfannengericht klassisch anbraten.",
+"nutrition": [
+591,
+42,
+76,
+15
+],
+"labels": [
+"Fisch"
+],
+"days": 1,
+"freeze": false,
+"tip": "Fisch am besten frisch braten.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "fischpaeckchen-mit-roestkartoffeln-salat",
+"title": "Fischpäckchen mit Röstkartoffeln & Salat",
+"categoryId": "ofen",
+"servings": 2,
+"minutes": 35,
+"ingredients": [
+"240 g Pangasius",
+"600 g festkochende Kartoffeln",
+"100 g Naturjoghurt",
+"25 g Mayonnaise",
+"75 g Blattsalatmischung",
+"1 Zitrone",
+"10 g Dill/Petersilie",
+"1 Knoblauchzehe",
+"4 g Gewürzmischung „Hello Patatas“",
+"Öl",
+"Salz",
+"Pfeffer"
+],
+"steps": [
+"Kartoffelscheiben mit „Hello Patatas“, 1 EL Öl, Salz und Pfeffer bei 200 °C 25–30 Min. goldbraun backen.",
+"Fischfilets in Alufolie/Backpapier mit Knoblauch, halbem Dill, Zitronensaft, 1 EL Öl, Salz und Pfeffer zu Päckchen verschließen und in den letzten 14–16 Min. mitbacken.",
+"Joghurt, Mayonnaise, Petersilie und restlichen Dill zu Dressing verrühren; warme Kartoffeln und Salat damit mischen."
+],
+"tm": "Dressing 10 Sek./Stufe 4 verrühren; Kartoffeln & Fisch im Ofen garen.",
+"nutrition": [
+607,
+32,
+56,
+23
+],
+"labels": [
+"Fisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Dressing separat aufbewahren.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "ofengemuese-mit-ziegenfrischkaesetaler-senf-dip",
+"title": "Ofengemüse mit Ziegenfrischkäsetaler & Senf-Dip",
+"categoryId": "ofen",
+"servings": 2,
+"minutes": 35,
+"ingredients": [
+"125 g Ziegenfrischkäsetaler",
+"400 g Drillinge",
+"1 Kohlrabi",
+"50 g Karotte",
+"40 g Blattsalatmischung",
+"20 g Sonnenblumenkerne",
+"1 Knoblauchzehe",
+"10 g Schnittlauch/Thymian",
+"25 g Senfsoße",
+"75 g Naturjoghurt",
+"Salz",
+"Öl",
+"Pfeffer",
+"Weißweinessig"
+],
+"steps": [
+"Drillinge, Kohlrabi und Karotten mit Knoblauch, 1 EL Öl, Salz und Pfeffer bei 220 °C 25–30 Min. backen; Sonnenblumenkerne in den letzten 5 Min. mitrösten.",
+"Joghurt und Senfsoße zu Dip verrühren; einen Teil mit halbem Schnittlauch und 1 TL Essig zum Salatdressing anrühren.",
+"Mit Ziegenfrischkäsetalern und Kräutern anrichten."
+],
+"tm": "Dip & Dressing 10 Sek./Stufe 4 verrühren; Gemüse im Ofen backen.",
+"nutrition": [
+582,
+22,
+61,
+26
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Salat und Dip getrennt halten.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "fischbouletten-mit-drillingen-romanasalat",
+"title": "Fischbouletten mit Drillingen & Romanasalat",
+"categoryId": "pfanne",
+"servings": 2,
+"minutes": 25,
+"ingredients": [
+"400 g Drillinge",
+"250 g Seelachs",
+"1 Romanasalat",
+"1 kleine Salatgurke",
+"1 Zitrone",
+"10 g Dill/Schnittlauch",
+"25 g Semmelbrösel",
+"75 g Naturjoghurt",
+"8 g „Hello Umami“",
+"10 ml mittelscharfer Senf",
+"Öl",
+"Butter",
+"Mehl",
+"Salz",
+"Pfeffer"
+],
+"steps": [
+"Kartoffeln 12–15 Min. kochen, abgießen und mit Butter sowie Kräutern schwenken.",
+"Fischwürfel mit Kräutern, Senf, „Hello Umami“, Salz, halbem Mehl und halben Semmelbröseln verkneten, Bouletten formen, in restlichen Bröseln wälzen und je Seite 4–5 Min. goldbraun braten.",
+"Romanasalat und Gurke mit Joghurt-Zitronen-Dressing mischen; restlichen Joghurt mit Kräutern als Dip servieren."
+],
+"tm": "Kartoffeln im Gareinsatz garen; Dips 10 Sek./Stufe 4 verrühren.",
+"nutrition": [
+529,
+32,
+63,
+16
+],
+"labels": [
+"Fisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "fettuccine-mit-kraeuterseitlingen-haselnuessen-trueffeloel",
+"title": "Fettuccine mit Kräuterseitlingen, Haselnüssen & Trüffelöl",
+"categoryId": "pasta",
+"servings": 2,
+"minutes": 20,
+"ingredients": [
+"270 g Fettuccine",
+"150 g Kräuterseitlinge",
+"125 g Champignons",
+"10 g Petersilie",
+"1 Zitronenthymian",
+"1 Knoblauchzehe",
+"40 g Hartkäse",
+"6 g Gemüsebrühpulver",
+"150 g Kochsahne",
+"8 ml Trüffelöl",
+"10 g Haselnüsse",
+"Olivenöl",
+"Salz",
+"Pfeffer",
+"Wasser"
+],
+"steps": [
+"Fettuccine 12 Min. bissfest garen.",
+"Haselnüsse mit halber Petersilie und Salz 3 Min. trocken anrösten und beiseitestellen.",
+"Pilze in Olivenöl scharf anbraten, Knoblauch und Zitronenthymian kurz mitschwitzen.",
+"Mit Kochsahne und Gemüsebrühe (in 150 ml Wasser) 1–2 Min. einkochen.",
+"Pasta, Hartkäse und restliche Petersilie unterheben, mit Nüssen und Trüffelöl toppen."
+],
+"tm": "Haselnüsse 3 Sek./Stufe 6 hacken; Pasta & Pilze klassisch zubereiten.",
+"nutrition": [
+852,
+30,
+106,
+32
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "kokos-tikka-masala-mit-ofen-blumenkohl-reis",
+"title": "Kokos-Tikka-Masala mit Ofen-Blumenkohl & Reis",
+"categoryId": "ofen",
+"servings": 2,
+"minutes": 35,
+"ingredients": [
+"150 g Basmatireis",
+"1 Blumenkohl",
+"1 Karotte",
+"1 Zwiebel",
+"2 Knoblauchzehen",
+"25 g Tikka-Masala-Paste",
+"180 ml Kokosmilch",
+"70 g Chana-Masala-Basis-Soße",
+"100 g Sahnejoghurt",
+"10 g Minze/Petersilie",
+"20 g Mandeln",
+"Öl",
+"Salz",
+"Pfeffer",
+"Wasser"
+],
+"steps": [
+"Blumenkohl und Karotte mit Öl, Salz und Pfeffer bei 220 °C ca. 25 Min. backen; in den letzten 5 Min. Mandeln und Knoblauchzehen mitrösten.",
+"Reis abgedeckt 10 Min. köcheln und 10 Min. ziehen lassen.",
+"Zwiebel und Knoblauch mit halber Tikka-Masala-Paste anbraten, mit Kokosmilch, Chana-Masala-Soße und 50 ml Wasser ca. 5 Min. köcheln.",
+"Ofengemüse unterheben.",
+"Gebackenen Knoblauch in Sahnejoghurt mit Kräutern als Dip verrühren."
+],
+"tm": "Reis im Gareinsatz garen; Curry-Soße 6 Min./98 °C/Linkslauf/Stufe 1 köcheln.",
+"nutrition": [
+792,
+22,
+91,
+41
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 3,
+"freeze": false,
+"tip": "Dip separat lagern.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "braune-linsen-mit-ofen-aubergine-salat-hummus",
+"title": "Braune Linsen mit Ofen-Aubergine, Salat & Hummus",
+"categoryId": "ofen",
+"servings": 2,
+"minutes": 35,
+"ingredients": [
+"160 g Hummus",
+"390 g braune Linsen",
+"1 Aubergine",
+"1 libanesisches Fladenbrot",
+"10 g Sesam",
+"2 g „Hello Baharat“",
+"1 Gurke",
+"1 rote Zwiebel",
+"1 Tomate",
+"1 Knoblauchzehe",
+"0,5 g gemahlener Kumin",
+"Öl",
+"Salz",
+"Pfeffer",
+"Weißweinessig",
+"Zucker",
+"Wasser"
+],
+"steps": [
+"Auberginenhälften mit Sesam, 2 EL Öl, Salz und Pfeffer bei 220 °C 20–25 Min. backen.",
+"Zwiebelstreifen in Essig, Zucker und Wasser kurz ziehen lassen.",
+"Gurke, Tomate und Zwiebeln mit Kumin und Olivenöl zu Salat mischen.",
+"Fladenbrot in der Pfanne erwärmen; Knoblauch, Linsen und „Hello Baharat“ 2–3 Min. anbraten.",
+"Alles mit Hummus anrichten."
+],
+"tm": "",
+"nutrition": [
+755,
+22,
+69,
+41
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 3,
+"freeze": false,
+"tip": "Fladenbrot & Salat frisch zugeben.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "fettuccine-mit-haehnchen-spinat-sahnesosse",
+"title": "Fettuccine mit Hähnchen-Spinat-Sahnesoße",
+"categoryId": "pasta",
+"servings": 2,
+"minutes": 20,
+"ingredients": [
+"250 g Hähnchengeschnetzeltes",
+"200 g Kochsahne",
+"20 g Kräuterbutter",
+"40 g geriebener Hartkäse",
+"4 g Gemüsebrühe",
+"1 Knoblauchzehe",
+"270 g Fettuccine",
+"50 g Babyspinat",
+"10 g Petersilie",
+"20 g Hartkäse",
+"Öl",
+"Salz",
+"Pfeffer"
+],
+"steps": [
+"Fettuccine 12 Min. kochen (Kochwasser auffangen).",
+"Hähnchen in Öl 2–3 Min. anbraten und herausnehmen.",
+"Sahne, Gemüsebrühe, Kräuterbutter, 50 ml Pastawasser und Knoblauch 2–3 Min. einkochen.",
+"Babyspinat zusammenfallen lassen, von der Hitze nehmen, geriebenen Hartkäse einrühren, Hähnchen und Pasta untermischen.",
+"Mit Petersilie und geraspeltem Käse toppen."
+],
+"tm": "Soße 4 Min./95 °C/Linkslauf/Stufe 1 einkochen; Pasta & Hähnchen klassisch zubereiten.",
+"nutrition": [
+1018,
+61,
+104,
+39
+],
+"labels": [
+"High Protein"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "frische-linguini-mit-hokkaido-kuerbis-walnuessen-spinat",
+"title": "Frische Linguini mit Hokkaido-Kürbis, Walnüssen & Spinat",
+"categoryId": "pasta",
+"servings": 2,
+"minutes": 15,
+"ingredients": [
+"375 g frische Linguini",
+"200 g Hokkaido-Kürbis",
+"50 g Babyspinat",
+"200 g Kochsahne",
+"1 Knoblauchzehe & Zwiebel",
+"5 g „Hello Muskat“",
+"20 g Hartkäse",
+"10 g Walnüsse",
+"2 g Chiliflocken",
+"10 g Petersilie/Schnittlauch",
+"Rapsöl",
+"Salz",
+"Pfeffer",
+"Wasser"
+],
+"steps": [
+"Linguini ca. 3 Min. kochen.",
+"Walnüsse 1 Min. anrösten und herausnehmen.",
+"Knoblauch, Zwiebel und Kürbis in Rapsöl 1–2 Min. anschwitzen, mit „Hello Muskat“, Kochsahne und 150 ml Wasser 3–4 Min. köcheln lassen.",
+"Linguini, Petersilie, Babyspinat und optional Chili unterheben, 2–3 Min. eindicken lassen und mit Walnüssen, Schnittlauch sowie Hartkäse anrichten."
+],
+"tm": "Kürbis-Soße 5 Min./95 °C/Linkslauf/Stufe 1 köcheln; Pasta & Toppings klassisch zubereiten.",
+"nutrition": [
+836,
+26,
+117,
+27
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "fettuccine-mit-ofen-kirschtomaten-pilz-sojasahne",
+"title": "Fettuccine mit Ofen-Kirschtomaten & Pilz-Sojasahne",
+"categoryId": "pasta",
+"servings": 2,
+"minutes": 25,
+"ingredients": [
+"250 g Fettuccine",
+"125 g Kirschtomaten",
+"200 g Champignon-Buchenpilze",
+"1 Schalotte",
+"1 Knoblauchzehe",
+"4 g Gemüsebrühe",
+"250 ml Sojasahne",
+"10 g Petersilie/Zitronenthymian",
+"Olivenöl",
+"Salz",
+"Pfeffer",
+"Wasser"
+],
+"steps": [
+"Knoblauch und Kirschtomaten mit Olivenöl bei 200 °C ca. 20 Min. rösten; Fettuccine ca. 12 Min. kochen.",
+"Buchenpilze anbraten und beiseitestellen; Schalotte und Champignons 2–3 Min. anbraten.",
+"Mit Sojasahne, Gemüsebrühe (in 50 ml Wasser) und Zitronenthymian 3–5 Min. einkochen.",
+"Pasta untermischen, Ofentomaten, Buchenpilze und Petersilie vorsichtig unterheben."
+],
+"tm": "Tomaten im Ofen rösten; Soße 5 Min./95 °C/Linkslauf/Stufe 1 einkochen.",
+"nutrition": [
+746,
+18,
+96,
+31
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "asiatische-gemuese-erdnuss-pfanne-mit-jasminreis",
+"title": "Asiatische Gemüse-Erdnuss-Pfanne mit Jasminreis",
+"categoryId": "pfanne",
+"servings": 2,
+"minutes": 25,
+"ingredients": [
+"150 g Basmatireis",
+"25 g Sweet-Chili-Soße",
+"2 Baby-Pak-Choi",
+"1 Knoblauchzehe",
+"1 rote Chilischote",
+"50 g Erdnussbutter",
+"180 ml Kokosmilch",
+"1 rote Spitzpaprika",
+"50 g Brokkoli",
+"50 ml Sojasoße",
+"1 Limette",
+"10 g geröstete Erdnüsse",
+"Öl",
+"Zucker",
+"Salz",
+"Pfeffer",
+"Weißweinessig",
+"Wasser"
+],
+"steps": [
+"Gemüse schneiden und Limette vierteln.",
+"Reis im Gareinsatz/Topf garen.",
+"Knoblauch, Spitzpaprika, Pak-Choi-Weiß, Brokkoli und Chili in Öl anbraten, mit Sojasoße und 100 g Garflüssigkeit/Wasser weich köcheln, grünen Pak-Choi kurz vor Schluss zugeben.",
+"Kokosmilch, Erdnussbutter, Sweet-Chili-Soße, restliche Sojasoße, Limettensaft und Wasser zur Soße verrühren und erhitzen.",
+"Reis mit Abrieb, Saft und Erdnüssen anrichten."
+],
+"tm": "Auf der Karte direkt enthalten (Knoblauch 3 Sek./Stufe 8, Reis & Brokkoli/Varoma 18 Min./Varoma/Stufe 1, Soße 6 Min./95 °C/Stufe 1).",
+"nutrition": [
+746,
+24,
+82,
+36
+],
+"labels": [
+"Vegetarisch",
+"Vegan"
+],
+"days": 2,
+"freeze": false,
+"tip": "Erdnüsse & Limette frisch toppen.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "knusprige-harissa-haehnchenstreifen-mit-suesskartoffeln-bohn",
+"title": "Knusprige Harissa-Hähnchenstreifen mit Süßkartoffeln & Bohnensalat",
+"categoryId": "ofen",
+"servings": 2,
+"minutes": 30,
+"ingredients": [
+"250 g Hähnchenbrustfilet",
+"2 g „Hello Paprika“",
+"2 g „Hello Harissa“",
+"40 g geriebener Hartkäse",
+"1 Knoblauchzehe",
+"50 g Panko-Mehl",
+"150 g Sahnejoghurt",
+"1 Bohnen-Mix",
+"1 Salatherz",
+"5 ml mittelscharfer Senf",
+"1 Limette",
+"1 rote Chilischote",
+"Mehl",
+"Öl",
+"Salz",
+"Pfeffer",
+"~400 g Süßkartoffel"
+],
+"steps": [
+"Süßkartoffelwürfel mit Öl, Harissa, Salz und Pfeffer bei 220 °C ca. 20 Min. backen.",
+"Hähnchenstreifen in Mehl, Joghurt und Panko-Käse-Mix wenden, in Öl 5–7 Min. anbraten und neben den Süßkartoffeln 8–10 Min. fertig backen.",
+"Bohnen abspülen, mit Knoblauch in der Pfanne 1–2 Min. erhitzen.",
+"Salatherz, Limetten-Senf-Joghurt-Dressing und Bohnen mischen; mit Hähnchen, Süßkartoffeln, Chili und Limettendip anrichten."
+],
+"tm": "Dressing & Dip 10 Sek./Stufe 4 verrühren; Ofen- und Pfannenschritte klassisch.",
+"nutrition": [
+927,
+62,
+84,
+34
+],
+"labels": [
+"High Protein"
+],
+"days": 2,
+"freeze": false,
+"tip": "Salat und Dip getrennt aufbewahren.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "couscous-mit-tomaten-zucchini-granatapfel-tahini-dip",
+"title": "Couscous mit Tomaten-Zucchini, Granatapfel & Tahini-Dip",
+"categoryId": "salate",
+"servings": 2,
+"minutes": 25,
+"ingredients": [
+"150 g Couscous",
+"35 g Tomatenmark",
+"1 Knoblauchzehe",
+"6 g „Hello Mezze“",
+"4 g Gemüsebrühe",
+"75 g Salatmix",
+"1 Zucchini",
+"25 g Tahin-Paste",
+"100 g Joghurt",
+"1 Zitrone",
+"8 g Granatapfelkerne",
+"Wasser",
+"Öl",
+"Salz",
+"Pfeffer",
+"Honig"
+],
+"steps": [
+"Zucchini in Öl 5–7 Min. anbraten und mit „Hello Mezze“ würzen.",
+"Couscous mit Tomatenmark, Knoblauch, Brühe, Gewürz und Wasser garen und quellen lassen.",
+"Joghurt, Honig, Tahini und Zitronensaft zu Dip verrühren; Salatmix mit 2 EL Dip und Zitrone marinieren.",
+"Couscous mit Zucchini, Salat, Granatapfelkernen und restlichem Dip anrichten."
+],
+"tm": "Auf der Karte direkt enthalten (Knoblauch 3 Sek./Stufe 8, Couscous-Basis 3 Min./120 °C/Stufe 1 + 8 Min./100 °C/Stufe 1, Dip 10 Sek./Stufe 4).",
+"nutrition": [
+617,
+20,
+91,
+17
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 3,
+"freeze": false,
+"tip": "Dip & Granatapfelkerne frisch zugeben.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "hackbaellchen-mit-karotten-kartoffelstampf-balsamico-zwiebel",
+"title": "Hackbällchen mit Karotten-Kartoffelstampf & Balsamico-Zwiebelsoße",
+"categoryId": "klassiker",
+"servings": 2,
+"minutes": 35,
+"ingredients": [
+"300 g gemischtes Hackfleisch",
+"1 Zwiebel",
+"1 Knoblauchzehe",
+"24 g Balsamico-Crème",
+"75 g Butter",
+"150 g mehlig kochende Kartoffeln",
+"200 g Karotten",
+"1 Tomate",
+"10 g Petersilie",
+"15 ml Rotweinessig",
+"75 g Schmand",
+"10 ml mittelscharfer Senf",
+"6 g Basilikumpaste",
+"Wasser",
+"Öl",
+"Zucker",
+"Salz",
+"Pfeffer"
+],
+"steps": [
+"Hackmasse mit Petersilie, Knoblauch, Senf, Salz und Pfeffer formen und im Varoma/Dampfgarer (oder Ofen) garen; Kartoffeln und Karotten parallel weich garen.",
+"Zwiebelstreifen in Öl anbraten, mit Brühe und Balsamico-Crème einkochen, Hackbällchen und Butter unterziehen.",
+"Kartoffeln und Karotten mit Schmand, Salz und Pfeffer stampfen.",
+"Mit Tomaten-Essig-Basilikum-Salat servieren."
+],
+"tm": "Auf der Karte direkt enthalten (Kräuter/Knoblauch zerkleinern, 28 Min./Varoma/Stufe 1 dampfgaren, Stampf 10 Sek./Stufe 5).",
+"nutrition": [
+871,
+35,
+40,
+59
+],
+"labels": [
+"High Protein"
+],
+"days": 3,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "gebackener-blumenkohl-mit-kraeuter-dip-gurken-tomaten-salat",
+"title": "Gebackener Blumenkohl mit Kräuter-Dip & Gurken-Tomaten-Salat",
+"categoryId": "ofen",
+"servings": 2,
+"minutes": 25,
+"ingredients": [
+"1 Blumenkohl",
+"50 g Panko-Mehl",
+"6 g „Hello Paprika“",
+"51 g Mayonnaise",
+"1 Knoblauchzehe",
+"150 g saure Sahne",
+"10 g Petersilie/Schnittlauch",
+"8 ml Worcester Sauce",
+"75 g Salatmix",
+"1 Gurke",
+"1 Tomate",
+"5 ml mittelscharfer Senf",
+"50 ml Buttermilch-Zitronen-Dressing",
+"Öl",
+"Salz",
+"Pfeffer"
+],
+"steps": [
+"Blumenkohlröschen mit Mayonnaise, Paprika, Knoblauch und Öl mischen, in Panko wenden und bei 220 °C 15–20 Min. goldbraun backen.",
+"Saure Sahne, Kräuter und Worcester Sauce zu Dip verrühren.",
+"Gurke, Tomate und Salatmix mit Buttermilch-Zitronen-Dressing und Senf anmachen und zusammen anrichten."
+],
+"tm": "Auf der Karte enthalten (Knoblauch & Kräuter 3 Sek./Stufe 8, Dip 15 Sek./Stufe 3,5; Backen im Ofen).",
+"nutrition": [
+623,
+16,
+40,
+44
+],
+"labels": [],
+"days": 2,
+"freeze": false,
+"tip": "Blumenkohl im Airfryer/Ofen aufknuspern.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "frische-paccheri-mit-mascarpone-spinatsosse-chorizo-walnuss-",
+"title": "Frische Paccheri mit Mascarpone-Spinatsoße & Chorizo-Walnuss-Topping",
+"categoryId": "pasta",
+"servings": 2,
+"minutes": 20,
+"ingredients": [
+"250 g frische Paccheri",
+"250 g Mascarpone",
+"50 g getrocknete Tomaten",
+"50 g Babyspinat",
+"6 g Hühnerbrühe",
+"60 g Chorizo",
+"20 g Walnüsse",
+"1 Knoblauchzehe",
+"Öl",
+"Wasser",
+"Salz",
+"Pfeffer"
+],
+"steps": [
+"Paccheri 3–4 Min. bissfest kochen.",
+"Chorizo und Walnüsse ohne Fett 3–4 Min. knusprig anrösten und beiseitestellen.",
+"Knoblauch und getrocknete Tomaten in Öl 1–2 Min. anbraten, mit Wasser und Brühe ablöschen, Mascarpone glatt rühren.",
+"Spinat zusammenfallen lassen, Pasta untermischen und mit Chorizo-Walnuss-Topping servieren."
+],
+"tm": "Pasta & Pfannenschritte klassisch (Topping separat anrösten).",
+"nutrition": [
+1132,
+14,
+82,
+76
+],
+"labels": [],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "rinderhack-porree-pfanne-mit-jasminreis",
+"title": "Rinderhack-Porree-Pfanne mit Jasminreis",
+"categoryId": "pfanne",
+"servings": 2,
+"minutes": 25,
+"ingredients": [
+"300 g Rinderhackfleisch",
+"4 g Rinderbrühe",
+"4 g „Hello Paprika“",
+"200 g Kochsahne",
+"1 rote Spitzpaprika",
+"1 rote Zwiebel",
+"1 Knoblauchzehe",
+"10 g Schnittlauch",
+"150 g Jasminreis",
+"1 Porree",
+"Wasser",
+"Öl",
+"Salz",
+"Pfeffer"
+],
+"steps": [
+"Jasminreis garen und Porree dampfgaren.",
+"Zwiebel, Knoblauch und Spitzpaprika-Streifen in Öl anbraten, Hackfleisch scharf anbraten, mit Paprika würzen, Brühe, Kochsahne und Wasser 2–3 Min. einkochen.",
+"Reis mit Porree auflockern und mit Hackfleischpfanne sowie Schnittlauch anrichten."
+],
+"tm": "Auf der Karte enthalten (Zwiebel/Knoblauch 5 Sek./Stufe 5, Reis & Porree 17 Min./Varoma/Stufe 1 + 5 Min. nachziehen).",
+"nutrition": [
+938,
+40,
+78,
+52
+],
+"labels": [
+"High Protein"
+],
+"days": 3,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "schweinefilet-medaillons-mit-honigkarotten-kartoffelspalten-",
+"title": "Schweinefilet-Medaillons mit Honigkarotten, Kartoffelspalten & Rahmsoße",
+"categoryId": "klassiker",
+"servings": 2,
+"minutes": 35,
+"ingredients": [
+"250 g Schweinefilet",
+"1 rote Zwiebel",
+"300 g Drillinge",
+"200 g Kochsahne",
+"20 g Honig",
+"6 Karotten",
+"4 g Rinderbrühe",
+"10 g Schnittlauch",
+"Öl",
+"Wasser",
+"Salz",
+"Pfeffer"
+],
+"steps": [
+"Kartoffeln und Karotten (mit Honig, Öl, Salz, Pfeffer) bei 200 °C ca. 25 Min. backen.",
+"Schweinefilet in Medaillons schneiden, je Seite 1–2 Min. scharf anbraten und herausnehmen.",
+"Zwiebelstreifen anbraten, mit Kochsahne, Wasser und Rinderbrühe ablöschen, Medaillons 6–7 Min. darin garziehen lassen und mit Schnittlauch servieren."
+],
+"tm": "Rahmmischung 10 Sek./Stufe 4 verrühren; Ofen- und Pfannenschritte klassisch.",
+"nutrition": [
+664,
+38,
+60,
+29
+],
+"labels": [
+"High Protein"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "tortellini-mit-geroesteter-paprika-cashew-sosse-zucchini",
+"title": "Tortellini mit gerösteter Paprika-Cashew-Soße & Zucchini",
+"categoryId": "pasta",
+"servings": 2,
+"minutes": 30,
+"ingredients": [
+"400 g frische Tortellini",
+"3 rote Spitzpaprika",
+"4 g Gemüsebrühe",
+"1 Knoblauchzehe",
+"1 Zwiebel",
+"20 g „Hello Paprika“",
+"40 g Cashewkerne",
+"1 Zucchini",
+"10 g Basilikum",
+"40 g Hartkäse",
+"Öl",
+"Wasser",
+"Salz",
+"Pfeffer"
+],
+"steps": [
+"Spitzpaprika, Zwiebel, Zucchini und Knoblauch mit Öl bei 200 °C 20–25 Min. rösten.",
+"Tortellini in heißem Wasser 3–4 Min. ziehen lassen und abgießen.",
+"Geröstete Paprika, Zwiebel und Knoblauch mit Cashewkernen, Brühe, Paprikagewürz und Wasser fein pürieren und erwärmen.",
+"Tortellini mit Soße, Zucchini, Hartkäse und Basilikum anrichten."
+],
+"tm": "Soße 20–30 Sek./Stufe 8–9 pürieren und 3 Min./80 °C/Stufe 2 erwärmen.",
+"nutrition": [
+737,
+29,
+103,
+23
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "spaghetti-mit-brokkolini-zitronen-kraeuterbroeseln-sahnesoss",
+"title": "Spaghetti mit Brokkolini, Zitronen-Kräuterbröseln & Sahnesoße",
+"categoryId": "pasta",
+"servings": 2,
+"minutes": 20,
+"ingredients": [
+"250 g Spaghetti",
+"200 g Brokkolini",
+"40 g geriebener Hartkäse",
+"6 g Gemüsebrühe",
+"200 g Kochsahne",
+"1 Knoblauchzehe",
+"1 Zitrone",
+"10 g Petersilie/Zitronenthymian",
+"40 g Hartkäse",
+"30 g Panko-Mehl",
+"2 g milde Chiliflocken",
+"10 g Butter",
+"1 Schalotte",
+"Olivenöl",
+"Wasser",
+"Salz",
+"Pfeffer"
+],
+"steps": [
+"Panko mit Butter und Zitronenthymian goldbraun rösten, abkühlen lassen und mit geraspeltem Hartkäse mischen.",
+"Spaghetti 5 Min. kochen, Brokkolini 3 Min. mitgaren.",
+"Knoblauch und Schalotte in Olivenöl anschwitzen, mit Kochsahne und Brühe ablöschen, Petersilie einrühren.",
+"Zitronenabrieb, Hartkäse und Chili einkochen, Pasta & Brokkolini untermischen und mit Kräuterbröseln toppen."
+],
+"tm": "Brösel & Pasta klassisch; Soße 4 Min./95 °C/Linkslauf/Stufe 1 einkochen.",
+"nutrition": [
+877,
+33,
+114,
+30
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Brösel getrennt aufbewahren.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "spinat-schupfnudel-pfanne-mit-bacon-champignons",
+"title": "Spinat-Schupfnudel-Pfanne mit Bacon & Champignons",
+"categoryId": "pfanne",
+"servings": 2,
+"minutes": 20,
+"ingredients": [
+"200 g Kochsahne",
+"200 g Champignons",
+"1 Zwiebel",
+"1 Knoblauchzehe",
+"75 g Babyspinat",
+"400 g Schupfnudeln",
+"100 g Bacon",
+"2 g Gewürzmischung „Hello Paprika“",
+"Öl",
+"Salz",
+"Pfeffer"
+],
+"steps": [
+"Champignons in Scheiben schneiden, Zwiebel fein würfeln, Knoblauch hacken, Bacon in 1 cm Streifen schneiden.",
+"Schupfnudeln in 1 EL Öl ca. 5 Min. anbraten und beiseitestellen.",
+"Bacon ohne Fett 3–4 Min. knusprig anbraten und zu den Schupfnudeln geben.",
+"Champignons, Zwiebel und Knoblauch ca. 5 Min. anbraten, mit Sahne und „Hello Paprika“ ablöschen und ca. 1 Min. einkochen.",
+"Schupfnudeln, Bacon und Spinat unterheben, durchschwenken und abschmecken."
+],
+"tm": "Zwiebel & Knoblauch 3 Sek./Stufe 6; Pfannengericht klassisch anbraten.",
+"nutrition": [
+695,
+25,
+70,
+35
+],
+"labels": [
+"High Protein"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "asiatische-hackfleischbaellchen-mit-jasminreis-gurken-karott",
+"title": "Asiatische Hackfleischbällchen mit Jasminreis & Gurken-Karotten-Salat",
+"categoryId": "pfanne",
+"servings": 2,
+"minutes": 25,
+"ingredients": [
+"300 g Rinderhackfleisch",
+"1 Knoblauchzehe",
+"15 g Ingwer",
+"25 ml Sojasoße",
+"1 rote Chilischote",
+"150 g Jasminreis",
+"1 Limette",
+"10 g Koriander",
+"2 Karotten",
+"1 Frühlingszwiebel",
+"1 Gurke",
+"10 g Sesam",
+"50 ml Teriyakisoße",
+"60 ml Sweet-Chili-Soße",
+"Öl",
+"Salz",
+"Pfeffer",
+"Wasser"
+],
+"steps": [
+"Jasminreis in 300 ml Wasser ca. 10 Min. köcheln und 10 Min. ziehen lassen.",
+"Hackfleisch mit geriebenem Ingwer, Knoblauch, Salz und Pfeffer mischen und ca. 12 Bällchen formen.",
+"Karotten- und Gurkenstreifen mit 2 EL Sweet-Chili-Dip anmachen.",
+"Bällchen in 1 EL Öl 4–5 Min. scharf anbraten, herausnehmen. 50 ml Wasser, restliche Sweet-Chili-Soße, Sojasoße, Teriyakisoße und Sesam einkochen, Bällchen darin glasieren.",
+"Mit Reis, Salat, Koriander und Limetten-Chili-Dip anrichten."
+],
+"tm": "Ingwer, Knoblauch & Kräuter zerkleinern; Reis im Gareinsatz garen, Bällchen in der Pfanne braten.",
+"nutrition": [
+852,
+41,
+92,
+36
+],
+"labels": [
+"High Protein"
+],
+"days": 2,
+"freeze": false,
+"tip": "Salat und Dip getrennt aufbewahren.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "kokos-chilinudeln-mit-champignons-paprika-sesam",
+"title": "Kokos-Chilinudeln mit Champignons, Paprika & Sesam",
+"categoryId": "pfanne",
+"servings": 2,
+"minutes": 20,
+"ingredients": [
+"1 Knoblauchzehe",
+"1 Frühlingszwiebel",
+"1 rote Paprika",
+"150 g Champignons",
+"20 g Ingwer",
+"1 Stängel Zitronengras",
+"200 g Chilinudeln",
+"10 g Sesam",
+"20 ml Sesamöl",
+"30 ml Sojasoße",
+"250 ml Kokosmilch",
+"8 g Honig",
+"1 rote Chilischote",
+"Salz",
+"Pfeffer"
+],
+"steps": [
+"Chilinudeln in kochendem Salzwasser ca. 5 Min. gar ziehen lassen.",
+"Sesam ohne Fett 1–2 Min. anrösten und beiseitestellen.",
+"Im Sesamöl Knoblauch, weiße Frühlingszwiebelringe, Zitronengras und Ingwer ca. 1 Min. anbraten.",
+"Paprika und Champignons 3–5 Min. braten, mit Sojasoße, Kokosmilch und Honig ablöschen.",
+"Nudeln untermischen, Zitronengras entfernen und mit Sesam, grünen Zwiebeln sowie Chili toppen."
+],
+"tm": "Aromaten 4 Sek./Stufe 7 zerkleinern; Soße 5 Min./95 °C/Linkslauf/Stufe 1 köcheln.",
+"nutrition": [
+821,
+12,
+81,
+38
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "pfannenknoedel-mit-pilz-gulasch-porreesosse",
+"title": "Pfannenknödel mit Pilz-Gulasch & Porreesoße",
+"categoryId": "pfanne",
+"servings": 2,
+"minutes": 35,
+"ingredients": [
+"1 Steinofenbaguette",
+"400 ml Milch",
+"10 g Gewürzmischung „Hello Muskat“",
+"25 g Weizenmehl",
+"1 Zwiebel",
+"20 g geriebener Hartkäse",
+"10 g Petersilie/Schnittlauch",
+"35 g Tomatenmark",
+"12,5 ml Sojasoße",
+"1 Porree",
+"300 g Champignons",
+"4 g Maisstärke",
+"Wasser",
+"Öl",
+"Butter",
+"Balsamicoessig",
+"Salz",
+"Pfeffer"
+],
+"steps": [
+"Baguettewürfel mit warmer Muskat-Petersilien-Milch, Hartkäse, Schnittlauch und Mehl zu Knödelmasse ziehen lassen; 8 Patties formen und in Öl je Seite 5–6 Min. abgedeckt/offen braten.",
+"Champignons mit Sojasoße und Balsamicoessig anbraten.",
+"Für die Soße Zwiebel, Tomatenmark, 200 ml Milch und Porreeringe garen, mit Champignons mischen und mit Stärke leicht andicken."
+],
+"tm": "Auf der Karte direkt enthalten (Zwiebel/Petersilie zerkleinern, Milch 5 Min./45 °C/Stufe 1,5 erwärmen, Soße 8 Min./98 °C/Stufe 1,5).",
+"nutrition": [
+691,
+28,
+92,
+23
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Knödel im Airfryer/Ofen aufknuspern.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "hackfleisch-bouletten-mit-apfel-speck-sosse-kartoffelstampf",
+"title": "Hackfleisch-Bouletten mit Apfel-Speck-Soße & Kartoffelstampf",
+"categoryId": "klassiker",
+"servings": 2,
+"minutes": 30,
+"ingredients": [
+"1 Apfel",
+"1 Zwiebel",
+"80 g Bacon",
+"200 g Kochsahne",
+"10 g Petersilie",
+"5 g Gewürzmischung „Hello Muskat“",
+"300 g gemischtes Hackfleisch",
+"600 g Kartoffeln",
+"20 g Butter",
+"Öl",
+"Wasser",
+"Eier",
+"Salz",
+"Pfeffer"
+],
+"steps": [
+"Kartoffeln mit Sahne, Wasser und Salz weich garen und mit Butter stampfen.",
+"Hackfleisch mit Petersilie, Salz und Pfeffer würzen, 2 Bouletten formen und je Seite ca. 5 Min. anbraten.",
+"Zwiebelstreifen und Bacon in der Pfanne anbraten, Bouletten herausnehmen.",
+"Apfelspalten kurz anbraten, mit Sahne und „Hello Muskat“ ca. 5 Min. einkochen.",
+"Bouletten zurückgeben und mit Stampf sowie Petersilie anrichten."
+],
+"tm": "Auf der Karte direkt enthalten (Hackmasse mischen, Kartoffeln 18 Min./98 °C/Stufe 1 mit Rühraufsatz, Stampf 20 Sek./Stufe 3).",
+"nutrition": [
+1086,
+45,
+70,
+68
+],
+"labels": [
+"High Protein"
+],
+"days": 3,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "gebackener-camembert-mit-knoblauchbrot-cranberry-dressing-sa",
+"title": "Gebackener Camembert mit Knoblauchbrot, Cranberry-Dressing & Salat",
+"categoryId": "ofen",
+"servings": 2,
+"minutes": 20,
+"ingredients": [
+"10 g Kürbiskerne",
+"1 Apfel",
+"1 Camembert",
+"2 Salatherzen",
+"8 g Honig",
+"10 g getrocknete Cranberries",
+"10 g Petersilie/Thymian",
+"1 Steinofenbaguette",
+"1 Knoblauchzehe",
+"80 ml Himbeer-Balsamico-Dressing",
+"Olivenöl",
+"Wasser",
+"Salz",
+"Pfeffer"
+],
+"steps": [
+"Baguettescheiben mit Knoblauchöl beträufeln und bei 200 °C ca. 8 Min. rösten; Kürbiskerne in den letzten 3 Min. mitrösten.",
+"Camembert mit Thymian dampfgaren (oder im Ofen weich backen) und mit Honig beträufeln.",
+"Apfel, Cranberries und Himbeer-Balsamico-Dressing mixen, mit Salatherzen vermengen und zusammen mit Brot sowie Camembert anrichten."
+],
+"tm": "Auf der Karte direkt enthalten (Knoblauchöl & Dressing mixen, Camembert 10 Min./Varoma/Stufe 1).",
+"nutrition": [
+1013,
+38,
+68,
+54
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 1,
+"freeze": false,
+"tip": "Frisch genießen (Brot & Camembert werden sonst weich.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "halloumi-wraps-mit-chimichurri-mayo-kartoffelspalten-gemuese",
+"title": "Halloumi-Wraps mit Chimichurri-Mayo, Kartoffelspalten & Gemüse",
+"categoryId": "ofen",
+"servings": 2,
+"minutes": 35,
+"ingredients": [
+"400 g festkochende Kartoffeln",
+"2 g Gewürzmischung „Hello Paprika“",
+"2 Tortilla-Wraps",
+"200 g Halloumi",
+"1 Zucchini",
+"1 Paprika",
+"1 rote Zwiebel",
+"150 g Sahnejoghurt",
+"34 ml Mayonnaise",
+"1 Knoblauchzehe",
+"1 rote Chilischote",
+"10 g Petersilie/Oregano",
+"Öl",
+"Zucker",
+"Salz",
+"Pfeffer",
+"~20 g Chimichurri"
+],
+"steps": [
+"Kartoffelspalten, Zucchini und Paprika mit Öl, Paprika, Salz und Pfeffer bei 220 °C 25–30 Min. rösten; Knoblauchzehe die ersten 10 Min. mitbacken.",
+"Zwiebelstreifen mit Zucker 6–8 Min. karamellisieren.",
+"Kräuter, Knoblauch, Joghurt, Chili und Chimichurri pürieren; einen Teil mit Mayonnaise zu Dip verrühren.",
+"Halloumi in Scheiben 3–4 Min. je Seite anbraten.",
+"Wraps mit Gemüse, Zwiebeln und Halloumi füllen, rollen und mit Kartoffelspalten servieren."
+],
+"tm": "Chimichurri-Soße pürieren; Ofen- und Pfannenschritte klassisch.",
+"nutrition": [
+1075,
+40,
+80,
+65
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Wraps & Kartoffeln getrennt aufwärmen.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "pilz-stroganoff-austernpilze",
+"title": "Pilz-Stroganoff mit Austernpilzen, Spinat & Karotten-Reis",
+"categoryId": "pfanne",
+"servings": 2,
+"minutes": 25,
+"ingredients": [
+"1 Karotte",
+"10 g Butter",
+"150 g Jasminreis",
+"1 Zwiebel",
+"1 Knoblauchzehe",
+"200 g Champignons",
+"100 g Austernpilze",
+"10 g Petersilie",
+"4 g rauchiges Gewürz",
+"200 ml Kochsahne",
+"150 g Babyspinat",
+"20 ml Sojasoße",
+"Wasser",
+"Öl",
+"Salz",
+"Pfeffer"
+],
+"steps": [
+"Geraspelte Karotte, Butter und Reis kurz anschwitzen, mit 300 ml Wasser ca. 10 Min. köcheln und 10 Min. ziehen lassen.",
+"Zwiebel, Knoblauch, Champignons und Austernpilze in 1 EL Öl anbraten, rauchiges Gewürz zugeben.",
+"Mit Kochsahne und Sojasoße 1–2 Min. einkochen, Babyspinat zusammenfallen lassen und abschmecken.",
+"Mit Karotten-Reis und Petersilie anrichten."
+],
+"tm": "Reis im Gareinsatz garen; Pilz-Soße 5 Min./95 °C/Linkslauf/Stufe 1 köcheln.",
+"nutrition": [
+604,
+18,
+76,
+25
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 3,
+"freeze": false,
+"tip": "Gekühlt aufbewahren.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+},
+{
+"id": "spinat-pfannkuechlein-roellchen-mit-meerrettichcr-me-apfel-f",
+"title": "Spinat-Pfannküchlein-Röllchen mit Meerrettichcrème, Apfel & Feldsalat",
+"categoryId": "ofen",
+"servings": 2,
+"minutes": 30,
+"ingredients": [
+"200 ml Milch",
+"150 g Weizenmehl",
+"50 g Babyspinat",
+"5 g Gewürzmischung „Hello Muskat“",
+"100 g Frischkäse",
+"100 g Radieschen",
+"1 Apfel",
+"10 g Sonnenblumenkerne",
+"75 g Feldsalat",
+"50 ml Honig-Senf-Dressing",
+"36 g Sahnemeerrettich",
+"1 Frühlingszwiebel",
+"Öl",
+"Wasser",
+"Salz",
+"Pfeffer"
+],
+"steps": [
+"Spinat, Milch, Wasser, Mehl, Muskat, Salz und Pfeffer zu Teig pürieren und 4 dünne Pfannkuchen ausbacken.",
+"Frühlingszwiebel, Meerrettich und Frischkäse verrühren, Pfannkuchen damit bestreichen, aufrollen und in eine Auflaufform legen.",
+"Apfelspalten und Sonnenblumenkerne daneben bei 200 °C 3–5 Min. backen.",
+"Feldsalat und Radieschen mit Honig-Senf-Dressing anmachen und servieren."
+],
+"tm": "Auf der Karte direkt enthalten (Spinat 3 Sek./Stufe 6, Teig 30 Sek./Stufe 10, Crème 15 Sek./Stufe 3,5).",
+"nutrition": [
+732,
+17,
+79,
+38
+],
+"labels": [
+"Vegetarisch"
+],
+"days": 2,
+"freeze": false,
+"tip": "Salat & Dressing getrennt aufbewahren.",
+"by": "EasyPrep",
+"ref": "HelloFresh-Rezeptkarte"
+}
+]

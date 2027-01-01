@@ -1,10 +1,11 @@
 /**
  * Start-Rezepte aus der Rezeptliste (Zutaten, Zeiten, Portionen, Nährwerte, Haltbarkeit).
  * „~“ vor einer Zutat = Menge stand nicht im Original und wurde ergänzt.
- * Bei Spannen („2–3 Tage“) gilt der kleinere Wert. Pilz-Stroganoff fehlte in der Liste und ist neu geschrieben.
+ * Bei Spannen („2–3 Tage“) gilt der kleinere Wert.
  */
 import { parseIngredient } from '../domain/ingredients';
 import type { Recipe, Season, Step } from '../domain/types';
+import { EXTRA_RECIPES } from './recipes.extra';
 
 /** Schritt: "Minuten[p]|Text" bzw. "Minuten[p]|Text|TM-Variante" (p = passiv) */
 function step(s: string): Step {
@@ -32,7 +33,7 @@ function r(id: string, title: string, categoryId: string, servings: number, minu
   };
 }
 
-export const SEED_RECIPES: Recipe[] = [
+const BASE_RECIPES: Recipe[] = [
   r('nudel-lachs-auflauf', 'Nudel-Lachs-Auflauf', 'ofen', 4, 40, [2, false, 'Gut aufwärmbar, vollständig durcherhitzen.'], { n: [610, 36, 54, 26], s: ['Herbst', 'Winter'], l: ['High Protein'] },
     '360 g Nudeln; 400 g Lachsfilet; 250 ml Kochsahne; 150 g Frischkäse; 150 g geriebener Käse; 1 Zwiebel; 1 Zehe Knoblauch; 1 TL Zitronensaft; Salz; Pfeffer; Dill', [
     '10p|Ofen auf 180 °C Umluft vorheizen. {nudeln} bissfest garen.',
@@ -271,11 +272,6 @@ export const SEED_RECIPES: Recipe[] = [
     '480p|Über Nacht im Kühlschrank ziehen lassen.',
     '1|Vor dem Essen mit {spekulatius} toppen.',
   ]),
-  r('pilz-stroganoff', 'Pilz-Stroganoff', 'pfanne', 3, 30, [2, false, 'Zügig kühlen, gründlich erhitzen.'], { s: ['Herbst', 'Winter'] },
-    '500 g Champignons; 300 g Nudeln; 1 Zwiebel; 150 g Schmand; 200 ml Gemüsebrühe; 1 EL Senf; 1 EL Tomatenmark; 2 TL Paprikapulver; 2 EL Öl; 1 Bund Petersilie; Salz; Pfeffer', [
-    '10|{champignons} in Scheiben, {zwiebel} in Würfel schneiden.|{zwiebel} 5 Sek./Stufe 5, {champignons} von Hand schneiden.',
-    '10p|{nudeln} in Salzwasser kochen.',
-    '8|Pilze in {öl} kräftig anbraten, Zwiebel, {tomatenmark} und {paprikapulver} mitrösten.|{öl} zur Zwiebel, 3 Min./120 °C/Stufe 1. {champignons}, {tomatenmark} und {paprikapulver} zugeben, 6 Min./120 °C/Linkslauf/Stufe 1.',
-    '7|{gemüsebrühe}, {senf} und {schmand} einrühren, kurz köcheln, mit {petersilie}, Salz und Pfeffer abschmecken.|{gemüsebrühe}, {senf} und {schmand} zugeben, 5 Min./95 °C/Linkslauf/Stufe 1.',
-  ]),
 ];
+
+export const SEED_RECIPES: Recipe[] = [...BASE_RECIPES, ...EXTRA_RECIPES];

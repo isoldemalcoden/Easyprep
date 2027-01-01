@@ -60,7 +60,7 @@ export function sanitizeRecipe(v: unknown, newId: () => string): Recipe | null {
       carbs: num(obj(r.given).carbs, 0, 0, 1000), fat: num(obj(r.given).fat, 0, 0, 1000),
     } } : {}),
     ...(Array.isArray(r.seasons) ? { seasons: SEASONS.filter((x) => list(r.seasons).includes(x)) } : {}),
-    ...(Array.isArray(r.labels) ? { labels: (['10 Min.', 'High Protein'] as const).filter((x) => list(r.labels).includes(x)) } : {}),
+    ...(Array.isArray(r.labels) ? { labels: (['Fisch', '10 Min.', 'High Protein', 'Vegan', 'Vegetarisch'] as const).filter((x) => list(r.labels).includes(x)) } : {}),
   };
 }
 

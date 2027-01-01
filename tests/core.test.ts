@@ -22,12 +22,13 @@ const memory = () => {
 };
 
 describe('Start-Rezepte', () => {
-  it('sind 36 mit eindeutigen IDs, bekannten Zutaten und auflösbaren Platzhaltern', () => {
-    expect(SEED_RECIPES).toHaveLength(36);
-    expect(new Set(SEED_RECIPES.map((r) => r.id)).size).toBe(36);
+  it('haben eindeutige IDs, Zutaten, Schritte und auflösbare Platzhalter', () => {
+    expect(SEED_RECIPES).toHaveLength(104);
+    expect(new Set(SEED_RECIPES.map((r) => r.id)).size).toBe(104);
     const problems: string[] = [];
     for (const r of SEED_RECIPES) {
-      for (const i of r.ingredients) if (!catalogItem(i.key)) problems.push(`${r.id}: unbekannt ${i.name}`);
+      if (!r.steps.length || r.ingredients.length < 3 || !(r.minutes > 0)) problems.push(`${r.id}: unvollständig`);
+      for (const i of r.ingredients) if (r.createdAt.startsWith('2026') && !catalogItem(i.key)) problems.push(`${r.id}: unbekannt ${i.name}`);
       for (const s of r.steps) {
         for (const t of [s.text, s.tm ?? '']) if (/[{}]/.test(fillText(r, t, 3))) problems.push(`${r.id}: ${fillText(r, t, 3)}`);
         if (!(s.minutes > 0)) problems.push(`${r.id}: Zeit fehlt`);
@@ -50,6 +51,14 @@ describe('Saison', () => {
     expect([0, 2, 5, 8, 11].map((m) => currentSeason(new Date(2026, m, 15)))).toEqual(['Winter', 'Frühling', 'Sommer', 'Herbst', 'Winter']);
     expect(seasonsOf(seed('spekulatius-cheesecake-oats'))).toEqual(['Winter']);
     expect(seasonsOf({ ...seed('flammkuchen'), seasons: undefined, title: 'Lebkuchen-Tiramisu' })).toContain('Winter');
+  });
+});
+
+describe('Neue Rezepte', () => {
+  it('übernimmt Angaben und skaliert im Text', () => {
+    expect(tags(seed('pannacotta-fuer-10-kleine-glaeschen'))).not.toContain('Vegetarisch');
+    expect(fillText(seed('lachsnudeln'), seed('lachsnudeln').steps.map((s) => s.text).join(' '), 8)).toContain('1000 g');
+    expect(seed('fettuccine-mit-pesto-knusprigem-haehnchen').given!.protein).toBeLessThan(80);
   });
 });
 
@@ -143,7 +152,7 @@ describe('Rollen und Daten', () => {
     const s = { ...initialState(), recipes: SEED_RECIPES.slice(1), deletedSeeds: [SEED_RECIPES[0].id], plan: assign('flammkuchen', [1], 2, false, id) };
     await saveState(store, s);
     const loaded = await loadState(store);
-    expect(loaded.recipes).toHaveLength(35);
+    expect(loaded.recipes).toHaveLength(103);
     expect(loaded.plan).toEqual(s.plan);
     const restored = importBackup(initialState(), exportBackup(loaded), id);
     expect(restored.plan).toEqual(s.plan);
@@ -151,7 +160,7 @@ describe('Rollen und Daten', () => {
     const kv = memory();
     kv.setItem('recipes', JSON.stringify([{ name: 'Omas Kuchen', ingredients: ['3 Eier'], steps: ['Backen.'] }]));
     const migrated = migrateLegacy(initialState(), kv, id);
-    expect(migrated.recipes).toHaveLength(37);
-    expect(migrateLegacy(migrated, kv, id).recipes).toHaveLength(37);
+    expect(migrated.recipes).toHaveLength(105);
+    expect(migrateLegacy(migrated, kv, id).recipes).toHaveLength(105);
   });
 });

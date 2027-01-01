@@ -18,7 +18,7 @@
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 400 15px/1.45 'Plus Jakarta Sans', system-ui, sans-serif; }
-h1 { font: 400 40px/1.1 'Great Vibes', cursive; margin: 0; }
+h1 { font: 800 30px/1.2 'Plus Jakarta Sans', system-ui, sans-serif; letter-spacing: -0.04em; margin: 0; }
 h2 { font-size: 18px; margin: 0; }
 h3 { font-size: 15px; margin: 18px 0 8px; }
 .top, main { max-width: 720px; margin: 0 auto; padding-inline: 16px; }
@@ -92,3 +92,8 @@ a { color: var(--ink); }
 .dot { width: 14px; height: 14px; border-radius: 50%; border: 1px solid var(--ink); }
 .top .row { margin: 0; }
 ::placeholder { color: var(--muted); opacity: 1; }
+.fav-item { position: relative; }
+.fav-item .card { padding-right: 52px; }
+.fav-item .heart { position: absolute; top: 8px; right: 8px; }
+.heart[aria-pressed=true] { color: #c2335a; background: var(--rose); }
+:root[data-theme=weihnachten] .heart[aria-pressed=true], :root[data-theme=herbst] .heart[aria-pressed=true] { color: var(--on-accent); }

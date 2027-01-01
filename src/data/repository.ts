@@ -2,7 +2,7 @@
  * Persistenz als Sammlungen von Datensätzen mit `id`. Das entspricht einer SQLite-Tabelle
  * (collection, id, json) – ein SQLite-Adapter muss nur `RecordStore` implementieren.
  */
-import type { Category, Comment, Household, PlanEntry, Rating, Recipe, Settings, ShoppingExtra } from '../domain/types';
+import type { Category, Comment, Household, ManualItem, PlanEntry, Rating, Recipe, Settings, ShoppingExtra } from '../domain/types';
 import { SEED_RECIPES } from './recipes.seed';
 
 export interface RecordStore {
@@ -40,6 +40,9 @@ export interface AppState {
   comments: Comment[];
   ratings: Rating[];
   checked: string[];
+  manual: ManualItem[];
+  /** „mitgliedId|rezeptId“ */
+  favorites: string[];
   household: Household;
   currentUser: string;
   settings: Settings;
@@ -57,7 +60,7 @@ const CATEGORIES: Category[] = [
 export const initialState = (): AppState => ({
   recipes: SEED_RECIPES,
   categories: CATEGORIES,
-  plan: [], extras: [], comments: [], ratings: [], checked: [],
+  plan: [], extras: [], comments: [], ratings: [], checked: [], manual: [], favorites: [],
   household: { id: 'home', name: 'Mein Haushalt', members: [{ id: 'me', name: 'Ich', role: 'admin' }], invites: [] },
   currentUser: 'me',
   settings: { persons: 2, diet: 'alle', warnings: true, thermomix: false, theme: 'pastell' },
@@ -91,6 +94,6 @@ export async function saveState(store: RecordStore, s: AppState): Promise<void> 
   for (const key of LISTS) {
     await store.replace(key, (s[key] as object[]).map((value, n) => ({ id: (value as { id?: string }).id ?? String(n), value })));
   }
-  const { checked, household, currentUser, settings, deletedSeeds, migrated } = s;
-  await store.replace('meta', [{ id: 'meta', checked, household, currentUser, settings, deletedSeeds, migrated }]);
+  const { checked, manual, favorites, household, currentUser, settings, deletedSeeds, migrated } = s;
+  await store.replace('meta', [{ id: 'meta', checked, manual, favorites, household, currentUser, settings, deletedSeeds, migrated }]);
 }

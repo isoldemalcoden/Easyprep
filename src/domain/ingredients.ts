@@ -196,6 +196,8 @@ Rotwein|p|85,0,3,0|200|
 Hummerpaste|f|200,10,10,13|40|hummerbutter
 Sriracha|p|100,2,20,1|100|
 `,
+  Getränke: '',
+  Drogerie: '',
   Sonstiges: `
 Wasser|p|0,0,0,0|100|
 Pangasius|f|90,15,0,3|125|
@@ -232,7 +234,7 @@ export const slug = (s: string) =>
     .normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 export const CATALOG: CatalogItem[] = Object.entries(TABLE).flatMap(([aisle, block]) =>
-  block.trim().split('\n').map((line) => {
+  block.trim().split('\n').filter(Boolean).map((line) => {
     const [name, kind, nums, piece, aliases] = line.split('|');
     return {
       key: slug(name), name, aisle: aisle as Aisle, kind: KIND[kind],

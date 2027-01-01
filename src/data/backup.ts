@@ -4,6 +4,7 @@
  */
 import { parseIngredient, slug } from '../domain/ingredients';
 import { ingredientTextLine, SEASONS } from '../domain/recipe';
+import { AISLES } from '../domain/shopping';
 import type { Category, Recipe, Step } from '../domain/types';
 import { PASTELS, type AppState, type KeyValue } from './repository';
 
@@ -15,8 +16,8 @@ const num = (v: unknown, fallback: number, min: number, max: number) =>
   typeof v === 'number' && Number.isFinite(v) ? Math.min(max, Math.max(min, v)) : fallback;
 
 export function exportBackup(s: AppState): string {
-  const { recipes, categories, plan, extras, comments, ratings, settings } = s;
-  return JSON.stringify({ app: 'EasyPrep', version: 1, recipes, categories, plan, extras, comments, ratings, settings }, null, 2);
+  const { recipes, categories, plan, extras, comments, ratings, manual, favorites, settings } = s;
+  return JSON.stringify({ app: 'EasyPrep', version: 1, recipes, categories, plan, extras, comments, ratings, manual, favorites, settings }, null, 2);
 }
 
 export function sanitizeRecipe(v: unknown, newId: () => string): Recipe | null {
@@ -102,6 +103,10 @@ export function importBackup(state: AppState, json: string, newId: () => string)
     const o = obj(c);
     return { recipeId: str(o.recipeId), author: str(o.author), stars: Math.round(num(o.stars, 3, 1, 5)) };
   }).filter((c) => ids.has(c.recipeId));
+  const manual = list(data.manual).map((m) => {
+    const o = obj(m);
+    return { id: str(o.id) || newId(), name: str(o.name).trim(), aisle: AISLES.find((a) => a === o.aisle) ?? 'Sonstiges' };
+  }).filter((m) => m.name);
   const s = obj(data.settings);
   return {
     ...state,
@@ -110,6 +115,8 @@ export function importBackup(state: AppState, json: string, newId: () => string)
     plan: merge(state.plan, plan),
     extras: merge(state.extras, extras),
     comments: merge(state.comments, comments),
+    manual: merge(state.manual, manual),
+    favorites: [...new Set([...state.favorites, ...list(data.favorites).map((f) => str(f)).filter((f) => ids.has(f.split('|')[1]))])],
     ratings: [...new Map([...state.ratings, ...ratings].map((x) => [`${x.recipeId}|${x.author}`, x])).values()],
     settings: {
       persons: num(s.persons, state.settings.persons, 1, 50),

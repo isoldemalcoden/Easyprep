@@ -1,12 +1,12 @@
-import { catalogItem } from './ingredients';
+import { catalogItem, parseIngredient } from './ingredients';
 import { countedName, formatAmount } from './recipe';
-import type { Aisle, PlanEntry, Recipe, ShoppingExtra, Unit } from './types';
+import type { Aisle, ManualItem, PlanEntry, Recipe, ShoppingExtra, Unit } from './types';
 
-export interface ShoppingItem { id: string; name: string; aisle: Aisle; amount: number | null; unit: Unit; recipes: string[] }
+export interface ShoppingItem { id: string; name: string; aisle: Aisle; amount: number | null; unit: Unit; recipes: string[]; manualId?: string }
 
 export const AISLES: Aisle[] = [
   'Obst & Gemüse', 'Brot & Backwaren', 'Fleisch & Wurst', 'Fisch', 'Kühlregal', 'Tiefkühl',
-  'Trockenwaren', 'Konserven & Gläser', 'Gewürze, Öle & Saucen', 'Sonstiges',
+  'Trockenwaren', 'Konserven & Gläser', 'Gewürze, Öle & Saucen', 'Getränke', 'Drogerie', 'Sonstiges',
 ];
 
 function normalize(amount: number | null, unit: Unit): [number | null, Unit] {
@@ -16,7 +16,7 @@ function normalize(amount: number | null, unit: Unit): [number | null, Unit] {
   return [amount, unit];
 }
 
-export function aggregate(recipes: Recipe[], plan: PlanEntry[], extras: ShoppingExtra[]): ShoppingItem[] {
+export function aggregate(recipes: Recipe[], plan: PlanEntry[], extras: ShoppingExtra[], manual: ManualItem[] = []): ShoppingItem[] {
   const map = new Map<string, ShoppingItem>();
   for (const { recipeId, persons } of [...plan, ...extras]) {
     const r = recipes.find((x) => x.id === recipeId);
@@ -32,7 +32,20 @@ export function aggregate(recipes: Recipe[], plan: PlanEntry[], extras: Shopping
       map.set(id, cur);
     }
   }
+  for (const m of manual) {
+    map.set(`manual|${m.id}`, { id: `manual|${m.id}`, manualId: m.id, name: m.name, aisle: m.aisle, amount: null, unit: '', recipes: [] });
+  }
   return [...map.values()].sort((a, b) => AISLES.indexOf(a.aisle) - AISLES.indexOf(b.aisle) || a.name.localeCompare(b.name, 'de'));
+}
+
+const DRINKS = /wasser|sprudel|saft|schorle|cola|limo|bier|wein|sekt|kaffee|tee\b|getränk|smoothie/i;
+const DRUGSTORE = /shampoo|duschgel|seife|zahn|deo|creme\b|windel|tampon|binden|rasier|toilettenpapier|klopapier|taschentücher|küchenrolle|spülmittel|waschmittel|weichspüler|müllbeutel|putz|reiniger|schwamm|alufolie|backpapier/i;
+
+/** Abteilung für selbst eingetragene Artikel */
+export function guessAisle(text: string): Aisle {
+  const known = catalogItem(parseIngredient(text).key);
+  if (known && known.key !== 'wasser') return known.aisle;
+  return DRUGSTORE.test(text) ? 'Drogerie' : DRINKS.test(text) ? 'Getränke' : 'Sonstiges';
 }
 
 export const itemLabel = (i: ShoppingItem) => (i.amount === null ? i.name : `${formatAmount(i.amount, i.unit)} ${countedName(i.id.split('|')[0], i.name, i.amount, i.unit)}`);

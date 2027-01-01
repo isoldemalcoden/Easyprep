@@ -196,7 +196,7 @@ function Admin({ s, onClose }: { s: AppState; onClose: () => void }) {
             update(() => ({
               ...remove([r.id]),
               recipes: s.recipes.filter((x) => x.id !== r.id).map((x) => (x.id === target.id ? merged : x)),
-              plan: move(s.plan), extras: move(s.extras), comments: move(s.comments), ratings: move(s.ratings),
+              plan: move(s.plan), extras: move(s.extras), favorites: s.favorites.map((f) => f.replace(`|${r.id}`, `|${target.id}`)), comments: move(s.comments), ratings: move(s.ratings),
             }));
           }}>
             <option value="">Zusammenführen in …</option>

@@ -17,6 +17,19 @@ const average = (s: AppState, id: string) => {
   return list.length ? list.reduce((n, r) => n + r.stars, 0) / list.length : 0;
 };
 
+const isFavorite = (s: AppState, id: string) => s.favorites.includes(`${me(s).id}|${id}`);
+
+function Heart({ s, id }: { s: AppState; id: string }) {
+  const on = isFavorite(s, id);
+  const key = `${me(s).id}|${id}`;
+  return (
+    <button class="icon-btn heart" aria-pressed={on} aria-label={on ? 'Aus Favoriten entfernen' : 'Zu Favoriten'}
+      onClick={() => update((x) => ({ favorites: on ? x.favorites.filter((f) => f !== key) : [...x.favorites, key] }))}>
+      <Icon name="heart" filled={on} />
+    </button>
+  );
+}
+
 export function Menu({ s }: { s: AppState }) {
   const [query, setQuery] = useState('');
   const [active, setActive] = useState<Tag[]>(s.settings.diet === 'vegan' ? ['Vegan'] : s.settings.diet === 'vegetarisch' ? ['Vegetarisch'] : []);
@@ -25,6 +38,9 @@ export function Menu({ s }: { s: AppState }) {
   const [category, setCategory] = useState('');
   const [seasonal, setSeasonal] = useState(false);
   const season = currentSeason();
+  const [onlyFavorites, setOnlyFavorites] = useState(false);
+  const [uploader, setUploader] = useState('');
+  const uploaders = [...new Set(s.recipes.map((r) => r.uploadedBy))].sort((a, b) => a.localeCompare(b, 'de'));
   const [open, setOpen] = useState<string>();
   const [upload, setUpload] = useState(false);
 
@@ -35,7 +51,8 @@ export function Menu({ s }: { s: AppState }) {
   const shown = base.filter((r) =>
     !hidden.has(r.categoryId) && (!category || r.categoryId === category) && r.minutes <= (maxMinutes >= 180 ? 1440 : maxMinutes)
     && r.title.toLowerCase().includes(query.toLowerCase()) && active.every((t) => tags(r).includes(t))
-    && (!seasonal || seasonsOf(r).includes(season)));
+    && (!seasonal || seasonsOf(r).includes(season))
+    && (!onlyFavorites || isFavorite(s, r.id)) && (!uploader || r.uploadedBy === uploader));
   const selected = s.recipes.find((r) => r.id === open);
 
   return (
@@ -49,13 +66,18 @@ export function Menu({ s }: { s: AppState }) {
         {ALL_TAGS.map((t) => (
           <button class="chip" aria-pressed={active.includes(t)} onClick={() => setActive(active.includes(t) ? active.filter((x) => x !== t) : [...active, t])}>{t}</button>
         ))}
-        <button class="chip" aria-pressed={seasonal} onClick={() => setSeasonal(!seasonal)}>Saisonale Küche: {season}</button>
+        <button class="chip" aria-pressed={seasonal} onClick={() => setSeasonal(!seasonal)}>Saisonal</button>
+        <button class="chip" aria-pressed={onlyFavorites} onClick={() => setOnlyFavorites(!onlyFavorites)}><Icon name="heart" /> Favoriten</button>
       </div>
       <div class="chips" aria-label="Kategorien">
         {categories.filter((c) => !c.hidden).map((c) => (
           <button class="chip" style={{ background: catColor(c.color) }} aria-pressed={category === c.id} onClick={() => setCategory(category === c.id ? '' : c.id)}>{c.name}</button>
         ))}
       </div>
+      <select value={uploader} aria-label="Hochgeladen von" onChange={(e) => setUploader(e.currentTarget.value)}>
+        <option value="">Rezepte von allen</option>
+        {uploaders.map((u) => <option value={u}>Von {u}</option>)}
+      </select>
       <label class="slider">Kochzeit bis {maxMinutes >= 180 ? 'beliebig' : `${maxMinutes} Min.`}
         <input type="range" min="10" max="180" step="5" value={maxMinutes} onInput={(e) => setMax(Number(e.currentTarget.value))} />
       </label>
@@ -68,7 +90,8 @@ export function Menu({ s }: { s: AppState }) {
           const stars = average(s, r.id);
           const match = matches?.find((m) => m.recipe.id === r.id);
           return (
-            <li key={r.id}>
+            <li key={r.id} class="fav-item">
+              <Heart s={s} id={r.id} />
               <button class="card" onClick={() => setOpen(r.id)}>
                 <span class="tag" style={{ background: catColor(cat?.color) }}>{cat?.name ?? 'Ohne Kategorie'}</span>
                 {r.status !== 'seed' && <span class={`tag ${r.status}`}>{STATUS[r.status]}</span>}
@@ -102,6 +125,7 @@ function Detail({ s, r, onClose }: { s: AppState; r: Recipe; onClose: () => void
   return (
     <Sheet title={r.title} onClose={onClose}>
       {r.reviewNotes && <div class="notice"><Icon name="warn" /> {r.reviewNotes.join(' · ')}</div>}
+      <Heart s={s} id={r.id} />
       <p class="muted">{r.minutes} Min. · hochgeladen von {r.uploadedBy}</p>
       <p class="muted">Quelle: {r.source.type === 'link' && /^https?:\/\//i.test(r.source.ref)
         ? <a href={r.source.ref} target="_blank" rel="noreferrer">{r.source.ref}</a> : r.source.ref}</p>

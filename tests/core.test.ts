@@ -6,7 +6,7 @@ import { schedule } from '../src/domain/cooking';
 import { catalogItem, lookup, parseIngredient } from '../src/domain/ingredients';
 import { assign, warnings } from '../src/domain/plan';
 import { currentSeason, fillText, seasonsOf, tags } from '../src/domain/recipe';
-import { aggregate, csv, itemLabel } from '../src/domain/shopping';
+import { aggregate, csv, guessAisle, itemLabel } from '../src/domain/shopping';
 import { LocalAuthProvider } from '../src/services/auth/AuthProvider';
 import { createInvite, redeem, revokeInvite, rotateInvites, setRole } from '../src/services/household';
 import { parseLinks, screen } from '../src/services/screening';
@@ -63,6 +63,15 @@ describe('Neue Rezepte', () => {
 });
 
 describe('Zutaten und Einkauf', () => {
+  it('ordnet eigene Artikel ein und speichert sie', async () => {
+    expect(['Shampoo', '6 Flaschen Wasser', 'Orangensaft', '1 l Milch', 'Batterien'].map(guessAisle)).toEqual(['Drogerie', 'Getränke', 'Getränke', 'Kühlregal', 'Sonstiges']);
+    const store = new KeyValueRecordStore(memory());
+    const s = { ...initialState(), manual: [{ id: 'm', name: 'Shampoo', aisle: 'Drogerie' as const }] };
+    await saveState(store, s);
+    expect((await loadState(store)).manual).toEqual(s.manual);
+    expect(importBackup(initialState(), exportBackup(s), id).manual).toEqual(s.manual);
+    expect(aggregate([], [], [], s.manual)).toHaveLength(1);
+  });
   it('liest Mengen und Einheiten', () => {
     expect(parseIngredient('½ TL Zimt')).toMatchObject({ amount: 0.5, unit: 'TL', key: 'zimt' });
     expect(parseIngredient('1 1/2').amount).not.toBeNaN();

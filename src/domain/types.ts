@@ -1,4 +1,5 @@
 export type Aisle =
+  | 'Getränke' | 'Drogerie'
   | 'Obst & Gemüse' | 'Fleisch & Wurst' | 'Fisch' | 'Kühlregal' | 'Tiefkühl'
   | 'Brot & Backwaren' | 'Trockenwaren' | 'Konserven & Gläser' | 'Gewürze, Öle & Saucen' | 'Sonstiges';
 
@@ -57,6 +58,7 @@ export interface Category { id: string; name: string; color: string; order: numb
 export interface Comment { id: string; recipeId: string; author: string; text: string; createdAt: string }
 export interface Rating { recipeId: string; author: string; stars: number }
 export interface PlanEntry { id: string; recipeId: string; day: number; cookDay: number; persons: number }
+export interface ManualItem { id: string; name: string; aisle: Aisle }
 export interface ShoppingExtra { id: string; recipeId: string; persons: number }
 
 export type Role = 'admin' | 'user';

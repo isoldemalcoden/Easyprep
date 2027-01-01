@@ -7,11 +7,13 @@
 :root[data-theme=weihnachten] {
   --bg: #1E4533; --card: #2A5842; --line: #5f8a6f; --ink: #FFF8E1; --muted: #d8e6d5; --on-accent: #FFF8E1;
   --blue: #3f6f7d; --mint: #9B2D30; --peach: #7a5a14; --rose: #9B2D30; --lilac: #8a6a1c;
+  --cat-0: #2f5d6e; --cat-1: #3f7a55; --cat-2: #8a6a1c; --cat-3: #9B2D30; --cat-4: #6e1f2c;
   color-scheme: dark;
 }
 :root[data-theme=herbst] {
   --bg: #8A4B25; --card: #75391A; --line: #c08a5c; --ink: #FDFCC4; --muted: #F6E7B0; --on-accent: #FDFCC4;
   --blue: #5e3418; --mint: #55561f; --peach: #5e3418; --rose: #7d2e22; --lilac: #4f2a12;
+  --cat-0: #5e3418; --cat-1: #55561f; --cat-2: #97560f; --cat-3: #7d2e22; --cat-4: #4f2a12;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -84,8 +86,8 @@ nav button[aria-current=page] { background: var(--rose); }
 .primary, .chip[aria-pressed=true], .stepper button, .tag, .notice, .nutrition div, .dropzone, nav button[aria-current=page] { color: var(--on-accent); }
 .notice a { color: inherit; }
 a { color: var(--ink); }
-/* Kategoriefarben bleiben pastell und brauchen immer dunkle Schrift */
-.chip[style], .tag[style] { color: #2d2a3a; }
+/* Kategorien folgen dem Farbschema (--cat-*) */
+.chip[style], .tag[style] { color: var(--on-accent); }
 .chip[style][aria-pressed=true] { border-color: var(--ink); box-shadow: 0 0 0 2px var(--ink); }
 .dot { width: 14px; height: 14px; border-radius: 50%; border: 1px solid var(--ink); }
 .top .row { margin: 0; }

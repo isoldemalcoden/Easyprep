@@ -9,7 +9,7 @@ import { inviteActive, redeem, removeMember, revokeInvite, rotateInvites, setRol
 import { exportFile } from '../services/platform';
 import { mergeRecipes } from '../services/screening/dedupe';
 import { newId } from '../services/screening/platformDeps';
-import { Icon, Sheet, Stepper } from './common';
+import { catColor, Icon, Sheet, Stepper } from './common';
 import { RecipeEditor } from './RecipeEditor';
 import { auth, me, update } from './store';
 import { INVITE_BASE } from './Week';
@@ -143,7 +143,7 @@ function Admin({ s, onClose }: { s: AppState; onClose: () => void }) {
         <div class="admin-row" key={c.id}>
           <input value={c.name} aria-label="Name" onChange={(e) => e.currentTarget.value.trim() && patch(c.id, { name: e.currentTarget.value.trim() })} />
           <div class="swatches">
-            {PASTELS.map((p) => <button class="swatch" style={{ background: p }} aria-label={`Farbe ${p}`} aria-pressed={c.color === p} onClick={() => patch(c.id, { color: p })} />)}
+            {PASTELS.map((p) => <button class="swatch" style={{ background: catColor(p) }} aria-label={`Farbe ${p}`} aria-pressed={c.color === p} onClick={() => patch(c.id, { color: p })} />)}
           </div>
           <button class="icon-btn" disabled={!i} aria-label="Nach oben" onClick={() => move(i, -1)}><Icon name="up" /></button>
           <button class="icon-btn" disabled={i === cats.length - 1} aria-label="Nach unten" onClick={() => move(i, 1)}><Icon name="down" /></button>

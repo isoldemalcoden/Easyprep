@@ -5,7 +5,7 @@ import { assign, DAYS } from '../domain/plan';
 import { ALL_TAGS, currentSeason, ingredientLabel, nutrition, scale, seasonsOf, tags, type Tag } from '../domain/recipe';
 import type { Recipe } from '../domain/types';
 import { newId } from '../services/screening/platformDeps';
-import { Icon, Sheet, Stepper } from './common';
+import { catColor, Icon, Sheet, Stepper } from './common';
 import { RecipeEditor } from './RecipeEditor';
 import { me, update } from './store';
 import { Upload } from './Upload';
@@ -53,7 +53,7 @@ export function Menu({ s }: { s: AppState }) {
       </div>
       <div class="chips" aria-label="Kategorien">
         {categories.filter((c) => !c.hidden).map((c) => (
-          <button class="chip" style={{ background: c.color }} aria-pressed={category === c.id} onClick={() => setCategory(category === c.id ? '' : c.id)}>{c.name}</button>
+          <button class="chip" style={{ background: catColor(c.color) }} aria-pressed={category === c.id} onClick={() => setCategory(category === c.id ? '' : c.id)}>{c.name}</button>
         ))}
       </div>
       <label class="slider">Kochzeit bis {maxMinutes >= 180 ? 'beliebig' : `${maxMinutes} Min.`}
@@ -70,7 +70,7 @@ export function Menu({ s }: { s: AppState }) {
           return (
             <li key={r.id}>
               <button class="card" onClick={() => setOpen(r.id)}>
-                <span class="tag" style={{ background: cat?.color }}>{cat?.name ?? 'Ohne Kategorie'}</span>
+                <span class="tag" style={{ background: catColor(cat?.color) }}>{cat?.name ?? 'Ohne Kategorie'}</span>
                 {r.status !== 'seed' && <span class={`tag ${r.status}`}>{STATUS[r.status]}</span>}
                 <strong>{r.title}</strong>
                 <span class="muted"><Icon name="clock" /> {r.minutes} Min. · {n.kcal} kcal · {n.protein} g Eiweiß{stars > 0 && ` · ${stars.toFixed(1)} von 5`}</span>

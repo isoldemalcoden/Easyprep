@@ -1,5 +1,9 @@
 import type { ComponentChildren } from 'preact';
 import { useEffect, useRef } from 'preact/hooks';
+import { PASTELS } from '../data/repository';
+
+/** Gespeichert bleibt die Pastellfarbe; Weihnachten und Herbst ersetzen sie per CSS-Variable. */
+export const catColor = (hex?: string) => (hex ? `var(--cat-${PASTELS.indexOf(hex)}, ${hex})` : undefined);
 
 /** Offene Ebenen; die Android-Zurück-Taste schließt jeweils die oberste. */
 export const backStack: { current: () => void }[] = [];

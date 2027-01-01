@@ -123,6 +123,7 @@ export function importBackup(state: AppState, json: string, newId: () => string)
       diet: (['alle', 'vegetarisch', 'vegan'].includes(str(s.diet)) ? s.diet : state.settings.diet) as AppState['settings']['diet'],
       warnings: typeof s.warnings === 'boolean' ? s.warnings : state.settings.warnings,
       thermomix: typeof s.thermomix === 'boolean' ? s.thermomix : state.settings.thermomix,
+      language: (['de', 'en', 'es'].includes(str(s.language)) ? s.language : state.settings.language) as AppState['settings']['language'],
       theme: (['pastell', 'weihnachten', 'herbst'].includes(str(s.theme)) ? s.theme : state.settings.theme) as AppState['settings']['theme'],
     },
     deletedSeeds: state.deletedSeeds.filter((id) => !recipes.some((r) => r.id === id)),

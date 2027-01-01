@@ -63,7 +63,7 @@ export const initialState = (): AppState => ({
   plan: [], extras: [], comments: [], ratings: [], checked: [], manual: [], favorites: [],
   household: { id: 'home', name: 'Mein Haushalt', members: [{ id: 'me', name: 'Ich', role: 'admin' }], invites: [] },
   currentUser: 'me',
-  settings: { persons: 2, diet: 'alle', warnings: true, thermomix: false, theme: 'pastell' },
+  settings: { persons: 2, diet: 'alle', warnings: true, thermomix: false, theme: 'pastell', language: 'de' },
   deletedSeeds: [],
   migrated: false,
 });

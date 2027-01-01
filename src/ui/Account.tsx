@@ -12,6 +12,7 @@ import { newId } from '../services/screening/platformDeps';
 import { catColor, Icon, Sheet, Stepper } from './common';
 import { RecipeEditor } from './RecipeEditor';
 import { auth, me, update } from './store';
+import { LANGS } from './i18n';
 import { INVITE_BASE } from './Week';
 
 export function Account({ s, invite, onClose }: { s: AppState; invite: string; onClose: () => void }) {
@@ -25,6 +26,11 @@ export function Account({ s, invite, onClose }: { s: AppState; invite: string; o
   if (admin) return <Admin s={s} onClose={() => setAdmin(false)} />;
   return (
     <Sheet title="Profil und Einstellungen" onClose={onClose}>
+      <label>Sprache
+        <select value={s.settings.language} onChange={(e) => settings({ language: e.currentTarget.value as AppState['settings']['language'] })}>
+          {LANGS.map(([id, label]) => <option value={id}>{label}</option>)}
+        </select>
+      </label>
       <label>Aktives Profil
         <select value={user.id} onChange={(e) => update(() => ({ currentUser: e.currentTarget.value }))}>
           {s.household.members.map((m) => <option value={m.id}>{m.name} ({m.role})</option>)}

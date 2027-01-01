@@ -9,6 +9,7 @@ import './ui/styles.css';
 import { Account } from './ui/Account';
 import { backStack, Icon } from './ui/common';
 import { Cook } from './ui/Cook';
+import { setLang } from './ui/i18n';
 import { Menu } from './ui/Menu';
 import { Shopping } from './ui/Shopping';
 import { applyTheme, ThemePicker } from './ui/ThemePicker';
@@ -43,6 +44,8 @@ function App() {
 
   const [themes, setThemes] = useState(false);
   useEffect(() => { if (s) applyTheme(s.settings.theme); }, [s?.settings.theme]);
+
+  if (s) setLang(s.settings.language);
 
   if (!s) return <p class="empty">Lädt …</p>;
   const View = TABS.find((t) => t[0] === tab)![3];

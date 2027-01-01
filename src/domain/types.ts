@@ -72,4 +72,5 @@ export interface Settings {
   warnings: boolean;
   thermomix: boolean;
   theme: Theme;
+  language: 'de' | 'en' | 'es';
 }

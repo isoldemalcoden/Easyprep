@@ -91,3 +91,4 @@ a { color: var(--ink); }
 .chip[style][aria-pressed=true] { border-color: var(--ink); box-shadow: 0 0 0 2px var(--ink); }
 .dot { width: 14px; height: 14px; border-radius: 50%; border: 1px solid var(--ink); }
 .top .row { margin: 0; }
+::placeholder { color: var(--muted); opacity: 1; }
